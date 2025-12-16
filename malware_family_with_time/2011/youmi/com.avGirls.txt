@@ -1,0 +1,12 @@
+WRITE_EXTERNAL_STORAGE
+INTERNET
+READ_PHONE_STATE
+URL.openConnection
+HttpURLConnection.getResponseCode
+URLConnection.connect
+TelephonyManager.getSubscriberId
+TelephonyManager.getDeviceId
+TelephonyManager.getNetworkOperatorName
+TelephonyManager.getNetworkOperator
+TelephonyManager.getSimSerialNumber
+LocationManager.getLastKnownLocation

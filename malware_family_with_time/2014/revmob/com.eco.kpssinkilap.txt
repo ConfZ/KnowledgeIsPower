@@ -1,0 +1,11 @@
+INTERNET
+ACCESS_NETWORK_STATE
+READ_PHONE_STATE
+PowerManager.newWakeLock
+TelephonyManager.getSimCountryIso
+TelephonyManager.getSimOperator
+TelephonyManager.getNetworkCountryIso
+ActivityManager.getRunningAppProcesses
+URL.openConnection
+HttpURLConnection.getResponseCode
+ContentResolver.query

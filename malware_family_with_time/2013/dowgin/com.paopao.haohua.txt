@@ -1,0 +1,16 @@
+INTERNET
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+MOUNT_UNMOUNT_FILESYSTEMS
+ACCESS_NETWORK_STATE
+GET_TASKS
+RECEIVE_BOOT_COMPLETED
+PackageManager.checkPermission
+URL.openConnection
+TelephonyManager.getDeviceId
+TelephonyManager.getNetworkType
+LocationManager.getLastKnownLocation
+LocationManager.requestLocationUpdates
+WifiManager.getConnectionInfo
+URLConnection.connect

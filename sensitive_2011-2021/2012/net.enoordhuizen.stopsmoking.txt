@@ -1,0 +1,13 @@
+INTERNET
+ACCESS_FINE_LOCATION
+READ_PHONE_STATE
+ACCESS_LOCATION_EXTRA_COMMANDS
+ACCESS_COARSE_LOCATION
+ACCESS_NETWORK_STATE
+TelephonyManager.getNetworkOperator
+TelephonyManager.getDeviceId
+TelephonyManager.getSimState
+TelephonyManager.getNetworkCountryIso
+WifiManager.getConnectionInfo
+TelephonyManager.getNetworkOperatorName
+LocationManager.getLastKnownLocation

@@ -1,0 +1,17 @@
+INTERNET
+RECEIVE_SMS
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+READ_SMS
+RECEIVE_BOOT_COMPLETED
+ContentResolver.query
+URLConnection.setReadTimeout
+URLConnection.connect
+HttpURLConnection.disconnect
+URL.openConnection
+HttpURLConnection.getResponseCode
+URLConnection.setConnectTimeout
+TelephonyManager.getSimSerialNumber
+TelephonyManager.getDeviceId
+TelephonyManager.getNetworkOperatorName
+TelephonyManager.getNetworkOperator

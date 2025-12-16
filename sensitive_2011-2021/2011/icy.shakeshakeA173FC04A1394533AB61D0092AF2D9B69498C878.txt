@@ -1,0 +1,13 @@
+MOUNT_UNMOUNT_FILESYSTEMS
+VIBRATE
+ACCESS_NETWORK_STATE
+WRITE_EXTERNAL_STORAGE
+INTERNET
+READ_PHONE_STATE
+URLConnection.connect
+URL.openConnection
+TelephonyManager.getSubscriberId
+TelephonyManager.getDeviceId
+TelephonyManager.getNetworkOperatorName
+TelephonyManager.getNetworkOperator
+LocationManager.getLastKnownLocation

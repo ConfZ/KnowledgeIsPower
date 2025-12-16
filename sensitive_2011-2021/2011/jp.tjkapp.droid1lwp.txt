@@ -1,0 +1,14 @@
+WRITE_APN_SETTINGS
+MODIFY_PHONE_STATE
+ACCESS_NETWORK_STATE
+RECEIVE_BOOT_COMPLETED
+WRITE_EXTERNAL_STORAGE
+INTERNET
+READ_PHONE_STATE
+TelephonyManager.getDeviceId
+TelephonyManager.getSubscriberId
+ContentResolver.query
+ContentResolver.update
+LocationManager.requestLocationUpdates
+LocationManager.getLastKnownLocation
+PowerManager.newWakeLock

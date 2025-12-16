@@ -1,0 +1,15 @@
+CAMERA
+ACCESS_FINE_LOCATION
+VIBRATE
+INTERNET
+READ_EXTERNAL_STORAGE
+NotificationManager.cancel
+NotificationManager.notify
+ContentResolver.query
+URLConnection.getContentType
+URLConnection.getContent
+URLConnection.addRequestProperty
+HttpURLConnection.getResponseCode
+URL.openConnection
+URLConnection.setConnectTimeout
+URLConnection.setReadTimeout

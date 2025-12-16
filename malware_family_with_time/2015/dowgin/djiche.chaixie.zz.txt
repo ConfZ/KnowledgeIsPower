@@ -1,0 +1,15 @@
+INTERNET
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+GET_PACKAGE_SIZE
+ACCESS_NETWORK_STATE
+GET_TASKS
+WRITE_SETTINGS
+Runtime.maxMemory
+WifiManager.getConnectionInfo
+TelephonyManager.getSimSerialNumber
+DownloadManager.query
+NotificationManager.cancel
+NotificationManager.notify
+TelephonyManager.getDeviceId

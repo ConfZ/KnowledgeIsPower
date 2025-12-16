@@ -1,0 +1,16 @@
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+INTERNET
+ACCESS_NETWORK_STATE
+WRITE_EXTERNAL_STORAGE
+VIBRATE
+READ_EXTERNAL_STORAGE
+URLConnection.getContent
+URL.openConnection
+HttpURLConnection.disconnect
+URLConnection.addRequestProperty
+HttpURLConnection.getResponseMessage
+URLConnection.getContentType
+HttpURLConnection.getResponseCode
+LocationManager.requestLocationUpdates
+LocationManager.getLastKnownLocation

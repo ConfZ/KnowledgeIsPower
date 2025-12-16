@@ -1,0 +1,15 @@
+INTERNET
+ACCESS_WIFI_STATE
+SET_WALLPAPER
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+GET_TASKS
+RECEIVE_BOOT_COMPLETED
+URLConnection.setConnectTimeout
+HttpURLConnection.getContentEncoding
+URLConnection.getContent
+HttpURLConnection.getResponseMessage
+URL.openConnection
+HttpURLConnection.getResponseCode
+URLConnection.connect

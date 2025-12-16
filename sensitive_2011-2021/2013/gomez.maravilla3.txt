@@ -1,0 +1,10 @@
+INTERNET
+ACCESS_WIFI_STATE
+SET_WALLPAPER
+READ_PHONE_STATE
+PackageManager.checkPermission
+WifiManager.getConnectionInfo
+TelephonyManager.getDeviceId
+TelephonyManager.getSimOperator
+ContentResolver.query
+ContentResolver.delete

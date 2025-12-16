@@ -1,0 +1,17 @@
+INTERNET
+CAMERA
+WRITE_EXTERNAL_STORAGE
+READ_PHONE_STATE
+CHANGE_CONFIGURATION
+MOUNT_UNMOUNT_FILESYSTEMS
+ACCESS_NETWORK_STATE
+GET_TASKS
+FLASHLIGHT
+Runtime.exec
+ActivityManager.getRunningAppProcesses
+ContentResolver.query
+TelephonyManager.getNetworkType
+URL.openConnection
+URLConnection.setReadTimeout
+URLConnection.setConnectTimeout
+URLConnection.getContent

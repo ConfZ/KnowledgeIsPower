@@ -1,0 +1,9 @@
+SEND_SMS
+INTERNET
+ACCESS_NETWORK_STATE
+READ_PHONE_STATE
+SmsManager.getDefault
+SmsManager.sendTextMessage
+TelephonyManager.getDeviceId
+TelephonyManager.getNetworkType
+WifiManager.getConnectionInfo

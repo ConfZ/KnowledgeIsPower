@@ -1,0 +1,12 @@
+INTERNET
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+WifiManager.getConnectionInfo
+TelephonyManager.getDeviceId
+NotificationManager.cancel
+NotificationManager.notify
+Runtime.exec
+PackageManager.checkPermission
+ContentResolver.query

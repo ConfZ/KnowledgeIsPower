@@ -1,0 +1,16 @@
+INTERNET
+SEND_SMS
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+ActivityManager.isLowRamDevice
+NotificationManager.cancel
+NotificationManager.notify
+ContentResolver.query
+PowerManager.newWakeLock
+URLConnection.connect
+URL.openStream
+URL.openConnection
+URLConnection.getContent
+SmsManager.sendTextMessage
+SmsManager.getDefault

@@ -1,0 +1,16 @@
+INTERNET
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+ACCESS_COARSE_LOCATION
+ACCESS_NETWORK_STATE
+NotificationManager.cancel
+NotificationManager.notify
+TelephonyManager.getSubscriberId
+TelephonyManager.getDeviceId
+WifiManager.getConnectionInfo
+TelephonyManager.getNetworkOperatorName
+TelephonyManager.getNetworkOperator
+TelephonyManager.getCellLocation
+TelephonyManager.getPhoneType
+LocationManager.getLastKnownLocation
+LocationManager.requestLocationUpdates

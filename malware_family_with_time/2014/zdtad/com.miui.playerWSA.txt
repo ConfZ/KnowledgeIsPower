@@ -1,0 +1,16 @@
+INTERNET
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+WAKE_LOCK
+MOUNT_UNMOUNT_FILESYSTEMS
+RECEIVE_BOOT_COMPLETED
+ACCESS_NETWORK_STATE
+GET_TASKS
+WRITE_SETTINGS
+ContentResolver.query
+NotificationManager.cancel
+NotificationManager.notify
+PowerManager.newWakeLock
+ContentResolver.delete
+ContentResolver.update

@@ -1,0 +1,13 @@
+ACCESS_WIFI_STATE
+WAKE_LOCK
+INTERNET
+CHANGE_WIFI_STATE
+ACCESS_NETWORK_STATE
+WRITE_EXTERNAL_STORAGE
+Runtime.exec
+URLConnection.setConnectTimeout
+HttpURLConnection.getResponseCode
+HttpURLConnection.disconnect
+URL.openConnection
+URLConnection.setReadTimeout
+URLConnection.connect

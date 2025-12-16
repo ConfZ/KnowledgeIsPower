@@ -1,0 +1,15 @@
+INTERNET
+SEND_SMS
+READ_PHONE_STATE
+RESTART_PACKAGES
+HttpURLConnection.disconnect
+URL.openConnection
+URLConnection.setConnectTimeout
+HttpURLConnection.getResponseCode
+ActivityManager.restartPackage
+SmsManager.getDefault
+SmsManager.sendTextMessage
+TelephonyManager.getDeviceId
+TelephonyManager.getSimSerialNumber
+TelephonyManager.getSubscriberId
+TelephonyManager.getSimOperator

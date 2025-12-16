@@ -1,0 +1,14 @@
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+CAMERA
+INTERNET
+WRITE_EXTERNAL_STORAGE
+RECORD_AUDIO
+ACCESS_NETWORK_STATE
+Runtime.exec
+URL.openConnection
+URLConnection.setReadTimeout
+HttpURLConnection.disconnect
+HttpURLConnection.getResponseCode
+URLConnection.connect
+URLConnection.setConnectTimeout

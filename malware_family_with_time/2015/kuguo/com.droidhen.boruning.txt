@@ -1,0 +1,10 @@
+INTERNET
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+ContentResolver.query
+URLConnection.setConnectTimeout
+URL.openConnection
+URLConnection.setReadTimeout
+HttpURLConnection.disconnect

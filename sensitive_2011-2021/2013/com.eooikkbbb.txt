@@ -1,0 +1,9 @@
+INTERNET
+ACCESS_NETWORK_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+URL.openStream
+URLConnection.connect
+URLConnection.getContent
+URL.openConnection
+TelephonyManager.getDeviceId

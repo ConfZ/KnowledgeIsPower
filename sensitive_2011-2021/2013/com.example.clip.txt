@@ -1,0 +1,12 @@
+INTERNET
+SEND_SMS
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+SmsManager.getDefault
+SmsManager.sendTextMessage
+TelephonyManager.getDeviceId
+URLConnection.setReadTimeout
+URLConnection.setConnectTimeout
+URL.openConnection
+Runtime.maxMemory

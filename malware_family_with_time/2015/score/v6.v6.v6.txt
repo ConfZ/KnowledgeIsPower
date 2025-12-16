@@ -1,0 +1,14 @@
+INTERNET
+RECEIVE_SMS
+SEND_SMS
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+READ_SMS
+ACCESS_NETWORK_STATE
+RECEIVE_BOOT_COMPLETED
+SmsManager.sendTextMessage
+SmsManager.getDefault
+TelephonyManager.getSimCountryIso
+TelephonyManager.getNetworkOperator
+TelephonyManager.getNetworkOperatorName
+TelephonyManager.getDeviceId

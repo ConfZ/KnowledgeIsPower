@@ -1,0 +1,12 @@
+INTERNET
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+READ_LOGS
+READ_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+PackageManager.checkPermission
+TelephonyManager.getDeviceId
+URLConnection.setConnectTimeout
+URL.openConnection
+URLConnection.connect

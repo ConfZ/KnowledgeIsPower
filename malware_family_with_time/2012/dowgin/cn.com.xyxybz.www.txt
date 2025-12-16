@@ -1,0 +1,16 @@
+INTERNET
+ACCESS_WIFI_STATE
+SET_WALLPAPER
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+NotificationManager.cancel
+URLConnection.setReadTimeout
+URL.openConnection
+URLConnection.setConnectTimeout
+LocationManager.getLastKnownLocation
+WifiManager.getConnectionInfo
+TelephonyManager.getSubscriberId
+TelephonyManager.getDeviceId
+TelephonyManager.getSimOperator
+NotificationManager.notify

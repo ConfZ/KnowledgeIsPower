@@ -1,0 +1,4 @@
+READ_PHONE_STATE
+INTERNET
+TelephonyManager.getDeviceId
+TelephonyManager.getSimSerialNumber

@@ -1,0 +1,14 @@
+ACCESS_WIFI_STATE
+ACCESS_NETWORK_STATE
+VIBRATE
+INTERNET
+READ_PHONE_STATE
+TelephonyManager.getSimCountryIso
+TelephonyManager.getNetworkCountryIso
+TelephonyManager.getSimOperator
+ActivityManager.getRunningAppProcesses
+PackageManager.checkPermission
+ContentResolver.query
+ContentResolver.delete
+TelephonyManager.getDeviceId
+WifiManager.getConnectionInfo

@@ -1,0 +1,8 @@
+SEND_SMS
+RECEIVE_SMS
+INTERNET
+PowerManager.newWakeLock
+SmsManager.sendMultipartTextMessage
+SmsManager.divideMessage
+SmsManager.getDefault
+ContentResolver.query

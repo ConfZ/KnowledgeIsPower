@@ -1,0 +1,10 @@
+CAMERA
+ACCESS_FINE_LOCATION
+INTERNET
+ACCESS_NETWORK_STATE
+VIBRATE
+WRITE_EXTERNAL_STORAGE
+READ_EXTERNAL_STORAGE
+ContentResolver.query
+LocationManager.getLastKnownLocation
+DownloadManager.enqueue

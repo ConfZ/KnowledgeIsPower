@@ -1,0 +1,13 @@
+INTERNET
+PERSISTENT_ACTIVITY
+RESTART_PACKAGES
+ACCESS_NETWORK_STATE
+GET_TASKS
+HttpURLConnection.disconnect
+URLConnection.connect
+URL.openConnection
+HttpURLConnection.getResponseCode
+TelephonyManager.getDeviceId
+ActivityManager.getRunningAppProcesses
+ActivityManager.restartPackage
+PackageManager.checkPermission

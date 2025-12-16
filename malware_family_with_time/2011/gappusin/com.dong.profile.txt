@@ -1,0 +1,12 @@
+VIBRATE
+ACCESS_NETWORK_STATE
+WRITE_EXTERNAL_STORAGE
+WRITE_SETTINGS
+INTERNET
+READ_PHONE_STATE
+URLConnection.connect
+TelephonyManager.getDeviceId
+NotificationManager.notify
+URL.openConnection
+URLConnection.setConnectTimeout
+URLConnection.getContent

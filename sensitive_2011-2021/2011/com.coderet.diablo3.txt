@@ -1,0 +1,13 @@
+INTERNET
+SET_WALLPAPER
+READ_PHONE_STATE
+URL.openConnection
+URLConnection.setConnectTimeout
+URLConnection.setReadTimeout
+URLConnection.getContent
+HttpURLConnection.disconnect
+URLConnection.connect
+HttpURLConnection.getResponseCode
+URLConnection.getURL
+TelephonyManager.getSimSerialNumber
+TelephonyManager.getDeviceId

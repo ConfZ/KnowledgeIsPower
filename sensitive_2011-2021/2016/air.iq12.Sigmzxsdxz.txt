@@ -1,0 +1,16 @@
+INTERNET
+VIBRATE
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+GET_TASKS
+PowerManager.newWakeLock
+ContentResolver.query
+ContentResolver.delete
+ContentResolver.openAssetFileDescriptor
+LocationManager.requestLocationUpdates
+LocationManager.getLastKnownLocation
+WifiManager.getConnectionInfo
+WifiManager.getDhcpInfo
+TelephonyManager.getCallState

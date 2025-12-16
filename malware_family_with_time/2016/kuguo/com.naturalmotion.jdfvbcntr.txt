@@ -1,0 +1,17 @@
+INTERNET
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+PowerManager.newWakeLock
+TelephonyManager.getDeviceId
+URLConnection.addRequestProperty
+HttpURLConnection.getResponseCode
+URLConnection.getContent
+HttpURLConnection.disconnect
+URLConnection.getContentType
+URL.openConnection
+LocationManager.getLastKnownLocation
+LocationManager.requestLocationUpdates
+Runtime.exec
+BluetoothAdapter.getAddress

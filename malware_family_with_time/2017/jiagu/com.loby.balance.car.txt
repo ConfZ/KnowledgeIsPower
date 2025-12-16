@@ -1,0 +1,4 @@
+BLUETOOTH
+VIBRATE
+INTERNET
+Runtime.exec

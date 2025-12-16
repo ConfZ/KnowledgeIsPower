@@ -1,0 +1,13 @@
+SEND_SMS
+RECEIVE_SMS
+ACCESS_NETWORK_STATE
+RECEIVE_BOOT_COMPLETED
+INTERNET
+READ_PHONE_STATE
+URL.openConnection
+HttpURLConnection.disconnect
+URLConnection.setConnectTimeout
+HttpURLConnection.getResponseCode
+SmsManager.getDefault
+SmsManager.sendTextMessage
+TelephonyManager.getSubscriberId

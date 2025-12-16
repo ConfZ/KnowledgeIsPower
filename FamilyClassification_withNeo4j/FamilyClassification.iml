@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module version="4">
+  <component name="AdditionalModuleElements">
+    <content url="file://$MODULE_DIR$" dumb="true">
+      <sourceFolder url="file://$MODULE_DIR$/src" isTestSource="false" />
+    </content>
+  </component>
+  <component name="EclipseModuleManager">
+    <libelement value="file:///home/fan/workspace/FamilyClassification/lib/libsvm.jar" />
+    <libelement value="file:///home/fan/workspace/FamilyClassification/lib/weka.jar" />
+    <libelement value="file:///home/fan/workspace/FamilyClassification/lib/wlsvm.jar" />
+    <src_description expected_position="0">
+      <src_folder value="file://$MODULE_DIR$/src" expected_position="0" />
+    </src_description>
+  </component>
+</module>

@@ -1,0 +1,12 @@
+VIBRATE
+INTERNET
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+RESTART_PACKAGES
+ACCESS_NETWORK_STATE
+ActivityManager.restartPackage
+TelephonyManager.getNetworkType
+TelephonyManager.getDeviceId
+TelephonyManager.getSubscriberId
+TelephonyManager.getSimSerialNumber

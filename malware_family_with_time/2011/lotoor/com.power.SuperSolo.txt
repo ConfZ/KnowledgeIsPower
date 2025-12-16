@@ -1,0 +1,11 @@
+CHANGE_WIFI_STATE
+VIBRATE
+ACCESS_WIFI_STATE
+INTERNET
+READ_PHONE_STATE
+TelephonyManager.getDeviceId
+TelephonyManager.getSubscriberId
+URL.openConnection
+Runtime.exec
+WifiManager.getWifiState
+WifiManager.setWifiEnabled

@@ -1,0 +1,17 @@
+INTERNET
+RECORD_AUDIO
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+GET_TASKS
+WRITE_SETTINGS
+ContentResolver.delete
+ContentResolver.query
+TelephonyManager.getDeviceId
+URLConnection.getContent
+URLConnection.setConnectTimeout
+URL.openConnection
+NotificationManager.notify
+NotificationManager.cancel
+URL.getContent
+LocationManager.getLastKnownLocation

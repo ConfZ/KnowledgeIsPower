@@ -1,0 +1,15 @@
+ACCESS_NETWORK_STATE
+WRITE_EXTERNAL_STORAGE
+WRITE_SETTINGS
+INTERNET
+ACCESS_FINE_LOCATION
+WAKE_LOCK
+READ_PHONE_STATE
+PowerManager.newWakeLock
+URLConnection.connect
+URL.openConnection
+TelephonyManager.getSubscriberId
+TelephonyManager.getDeviceId
+TelephonyManager.getNetworkOperatorName
+TelephonyManager.getNetworkOperator
+LocationManager.getLastKnownLocation

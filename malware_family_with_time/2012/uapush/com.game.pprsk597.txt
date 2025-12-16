@@ -1,0 +1,16 @@
+INTERNET
+VIBRATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+WAKE_LOCK
+MOUNT_UNMOUNT_FILESYSTEMS
+READ_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+RECEIVE_BOOT_COMPLETED
+PowerManager.newWakeLock
+TelephonyManager.getNetworkOperator
+TelephonyManager.getSubscriberId
+TelephonyManager.getDeviceId
+NotificationManager.cancel
+NotificationManager.notify
+URL.getContent

@@ -1,0 +1,14 @@
+INTERNET
+RECEIVE_SMS
+SEND_SMS
+CALL_PHONE
+READ_SMS
+WRITE_SMS
+HttpURLConnection.getResponseCode
+URL.openConnection
+URLConnection.addRequestProperty
+URL.openStream
+ContentResolver.query
+ContentResolver.delete
+SmsManager.getDefault
+SmsManager.sendTextMessage

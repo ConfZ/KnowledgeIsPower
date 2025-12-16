@@ -1,0 +1,15 @@
+RECORD_AUDIO
+ACCESS_COARSE_LOCATION
+INTERNET
+ACCESS_FINE_LOCATION
+READ_PHONE_STATE
+URL.openConnection
+URLConnection.setConnectTimeout
+URLConnection.setReadTimeout
+URLConnection.getContent
+HttpURLConnection.disconnect
+URLConnection.connect
+HttpURLConnection.getResponseCode
+URLConnection.getURL
+TelephonyManager.getSimSerialNumber
+TelephonyManager.getDeviceId

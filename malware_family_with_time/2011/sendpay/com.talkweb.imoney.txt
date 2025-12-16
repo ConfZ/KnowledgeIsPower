@@ -1,0 +1,15 @@
+VIBRATE
+ACCESS_WIFI_STATE
+ACCESS_NETWORK_STATE
+WRITE_EXTERNAL_STORAGE
+INTERNET
+READ_PHONE_STATE
+URL.openConnection
+URLConnection.setConnectTimeout
+HttpURLConnection.getResponseCode
+URLConnection.getContent
+URLConnection.setReadTimeout
+URLConnection.connect
+TelephonyManager.getDeviceId
+TelephonyManager.getNetworkType
+WifiManager.getConnectionInfo

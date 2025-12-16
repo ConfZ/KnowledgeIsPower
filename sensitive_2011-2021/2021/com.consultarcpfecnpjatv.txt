@@ -1,0 +1,15 @@
+ACCESS_NETWORK_STATE
+VIBRATE
+INTERNET
+ActivityManager.getRunningAppProcesses
+Runtime.exec
+TelephonyManager.getDeviceId
+LocationManager.getLastKnownLocation
+ContentResolver.query
+PackageManager.checkPermission
+ActivityManager.isLowRamDevice
+PowerManager.newWakeLock
+NotificationManager.cancel
+NotificationManager.notify
+PowerManager.isInteractive
+PowerManager.isScreenOn

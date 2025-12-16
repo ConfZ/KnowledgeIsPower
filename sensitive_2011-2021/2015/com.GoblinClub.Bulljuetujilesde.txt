@@ -1,0 +1,15 @@
+INTERNET
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+PowerManager.newWakeLock
+TelephonyManager.getDeviceId
+URLConnection.getContent
+HttpURLConnection.getResponseCode
+URLConnection.getContentType
+URLConnection.addRequestProperty
+URL.openConnection
+HttpURLConnection.disconnect
+LocationManager.getLastKnownLocation
+LocationManager.requestLocationUpdates

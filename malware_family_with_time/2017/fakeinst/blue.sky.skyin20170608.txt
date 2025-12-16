@@ -1,0 +1,15 @@
+DISABLE_KEYGUARD
+INTERNET
+WRITE_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+READ_EXTERNAL_STORAGE
+PackageManager.checkPermission
+ActivityManager.isLowRamDevice
+NotificationManager.cancel
+NotificationManager.notify
+ContentResolver.query
+PowerManager.newWakeLock
+URL.openConnection
+URLConnection.connect
+URLConnection.getContent
+URL.openStream

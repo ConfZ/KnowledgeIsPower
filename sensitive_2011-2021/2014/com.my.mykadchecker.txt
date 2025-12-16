@@ -1,0 +1,14 @@
+INTERNET
+ACCESS_NETWORK_STATE
+PowerManager.newWakeLock
+URL.openConnection
+URLConnection.connect
+HttpURLConnection.disconnect
+HttpURLConnection.getResponseCode
+ContentResolver.query
+TelephonyManager.getPhoneType
+TelephonyManager.getNetworkType
+TelephonyManager.getNetworkOperator
+URLConnection.addRequestProperty
+HttpURLConnection.getResponseMessage
+PackageManager.checkPermission

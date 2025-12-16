@@ -1,0 +1,14 @@
+INTERNET
+ACCESS_NETWORK_STATE
+ACCESS_COARSE_LOCATION
+ContentResolver.query
+URL.openConnection
+URLConnection.connect
+HttpURLConnection.getResponseCode
+TelephonyManager.getSimOperator
+TelephonyManager.getCellLocation
+TelephonyManager.getPhoneType
+TelephonyManager.getNetworkOperator
+LocationManager.requestLocationUpdates
+LocationManager.getLastKnownLocation
+URL.openStream

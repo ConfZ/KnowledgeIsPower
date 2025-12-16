@@ -1,0 +1,16 @@
+INTERNET
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+WAKE_LOCK
+MOUNT_UNMOUNT_FILESYSTEMS
+ACCESS_NETWORK_STATE
+GET_TASKS
+RECEIVE_BOOT_COMPLETED
+LocationManager.requestLocationUpdates
+LocationManager.getLastKnownLocation
+PowerManager.newWakeLock
+URL.openConnection
+URLConnection.getContent
+URLConnection.getContentType
+URL.openStream

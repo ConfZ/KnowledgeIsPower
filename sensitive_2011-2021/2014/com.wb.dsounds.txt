@@ -1,0 +1,13 @@
+INTERNET
+ACCESS_WIFI_STATE
+READ_CONTACTS
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+WRITE_SETTINGS
+PowerManager.newWakeLock
+WifiManager.getConnectionInfo
+TelephonyManager.getDeviceId
+ContentResolver.delete
+ContentResolver.update
+ContentResolver.query

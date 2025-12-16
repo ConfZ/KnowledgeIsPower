@@ -1,0 +1,13 @@
+INTERNET
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+GET_TASKS
+TelephonyManager.getSimOperator
+PackageManager.checkPermission
+TelephonyManager.getDeviceId
+WifiManager.getConnectionInfo
+Runtime.exec
+TelephonyManager.getNetworkOperatorName
+TelephonyManager.getNetworkOperator

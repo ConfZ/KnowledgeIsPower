@@ -1,0 +1,17 @@
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+INTERNET
+GET_TASKS
+ActivityManager.isLowRamDevice
+NotificationManager.cancel
+NotificationManager.notify
+PowerManager.newWakeLock
+ContentResolver.query
+HttpURLConnection.getResponseCode
+URL.openConnection
+URLConnection.setConnectTimeout
+HttpURLConnection.disconnect
+TelephonyManager.getDeviceId
+WifiManager.getConnectionInfo

@@ -1,0 +1,5 @@
+ACCESS_NETWORK_STATE
+INTERNET
+ActivityManager.getRunningAppProcesses
+Runtime.exec
+TelephonyManager.getDeviceId

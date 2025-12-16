@@ -1,0 +1,7 @@
+SEND_SMS
+READ_CONTACTS
+INTERNET
+READ_PHONE_STATE
+TelephonyManager.getDeviceId
+ContentResolver.query
+SmsManager.getDefault

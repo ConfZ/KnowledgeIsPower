@@ -1,0 +1,14 @@
+SET_WALLPAPER
+ACCESS_NETWORK_STATE
+WRITE_EXTERNAL_STORAGE
+INTERNET
+READ_PHONE_STATE
+URL.openConnection
+URL.openStream
+URLConnection.connect
+URLConnection.getContent
+TelephonyManager.getSubscriberId
+TelephonyManager.getDeviceId
+TelephonyManager.getNetworkOperatorName
+TelephonyManager.getNetworkOperator
+LocationManager.getLastKnownLocation

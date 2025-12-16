@@ -1,0 +1,9 @@
+ACCESS_NETWORK_STATE
+INTERNET
+PackageManager.checkPermission
+ActivityManager.isLowRamDevice
+NotificationManager.cancel
+NotificationManager.notify
+ContentResolver.query
+PowerManager.newWakeLock
+LocationManager.getLastKnownLocation

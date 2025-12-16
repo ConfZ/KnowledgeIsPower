@@ -1,0 +1,541 @@
+.
+|-- APKData
+|   |-- APKTool.java /*输入为一个apk文件的绝对路径以及其预设输出路径，调用apktool命令工具，对其进行反编译*/
+|   |-- ReduceGraph
+|   |   `-- ReduceGraph.java  /*对方法图进行简化，只保留敏感源节点、敏感目的节点以及这些节点的父节点*/
+|   |-- SmaliData
+|   |   |-- MethodCalling.java  
+|   |   |-- SmaliClass.java   /*这个类代表一个 Smali 文件，它包含了 Smali 文件的路径、源文件名、方法列表等信息。它的主要功能是解析 Smali 文件，提取其中的方法信息，并将这些信息存储在 SmaliMethod 对象中。*/
+|   |   |-- SmaliDir.java  /*这个类代表一个包含 Smali 文件的目录。它的主要功能是遍历目录中的所有 Smali 文件，并为每个文件创建一个 SmaliClass 对象。这个类还包含了一个内部类 fileTree，用于构建一个表示文件系统的树形结构*/
+|   |   `-- SmaliMethod.java  /*这个类代表一个 Smali 文件中的方法。它包含了方法的包名、方法名、参数列表、返回值等信息。它的主要功能是解析 Smali 代码，提取其中的方法调用信息，并将这些信息存储在 MethodCalling 对象中*/   
+|   `-- SmaliGraph
+|       |-- Color.java  /*这个类定义了一个颜色对象，包含红色、绿色和蓝色三个属性。它提供了获取和设置这些属性的方法，以及一个获取 RGB 值的方法。*/
+|       |-- DotToGraph.java   /*这个类用于将 DOT 文件转换为图形。它读取 DOT 文件，解析其中的节点和边，并将它们存储在 MethodGraph 对象中。*/
+|       |-- GexfToGraph.java  /*这个类用于将 GEXF 文件转换为图形。它读取 GEXF 文件，解析其中的节点和边，并将它们存储在 MethodGraph 对象中。 */
+|       |-- GraphToDot.java   /*这个类用于将图形转换为 DOT 文件。它接受一个 MethodGraph 对象，并将其转换为 DOT 文件。 */
+|       |-- GraphToGexf.java  /*这个类用于将图形转换为 GEXF 文件。它接受一个 MethodGraph 对象，并将其转换为 GEXF 文件。 */
+|       |-- MethodEdge.java  /*这个类表示一个方法调用的边。它包含了调用者方法和被调用者方法的信息*/
+|       |-- MethodGraph.java   /*这个类表示一个方法调用图。它包含了图中的所有节点和边，以及一些与图相关的操作，如初始化图、添加节点和边等。*/
+|       |-- MethodNode.java    /*这个类表示一个方法的节点。它包含了方法的包名、方法名、参数列表、返回值等信息。*/
+|       `-- SICG.java  /*这个类是最外层的封装类，它接受一个 APK 文件路径，输出一个文件夹，文件夹内包含 APK 文件的反编译文件，以及一些与函数调用关系图相关的文件。并且新建一个子文件夹 SICG，内部包含SICG-source.gexf   完整的函数调用关系图，SICG-reduce.gexf　约减的函数调用关系图，SICG-reduce.dot    约减的函数调用关系图的dot存储格式，source.txt　敏感源节点列表，source.txt　敏感源节点列表，Information.txt	该文件的基本相关信息，包括文件名，smali文件数目，节点个数，节点边数，敏感源节点个数，敏感目的节点个数。*/
+|-- CandicateFamily
+|   |-- PKCandiFal.java   /*这个类代表一个 APK 文件的候选家族。它包含了 APK 文件的路径、实际家族、预测家族、敏感方法列表等信息。它的主要功能是初始化实际A家族，初始化敏感方法列表，计算与每个家族的相似度，并获取候选家族列表。*/
+|   |-- FamilyCandicateStatistic.java   /*这个类用于统计家族的候选信息。它包含了家族目录的路径、家族名称、预测率、预测数量等信息。它的主要功能是统计所有 APK 的候选信息，写入家族预测列表到文件，并获取统计字符串。*/
+|   `-- FamilyWeightScore.java  /*这个类用于获取家族的权重分数。它包含了权重分数文件路径和方法分数映射。它的主要功能是初始化分数映射。*/
+|-- CheckComplete
+|   |-- CheckCommunityFileComplete.java  /*这个类用于检查社区文件的完整性。它遍历所有的家族文件夹，对每个 APK 文件，检查其社区文件是否存在并且是否完整。如果文件不存在或者不完整，它会将 APK 文件的路径打印出来。*/
+|   |-- CheckSmaliComplete.java  /*这个类用于检查 Smali 文件的完整性。它遍历所有的家族文件夹，对每个 APK 文件，检查其 Smali 文件和反编译文件是否存在并且是否完整。如果文件不存在或者不完整，它会将 APK 文件的路径打印出来。 */
+|   `-- ComlementCommunityDetection.java  /*这个类用于补全社区检测。它首先从一个文件中读取 APK 文件的路径列表，然后对每个 APK 文件，执行社区检测操作。如果社区检测成功，它会记录下执行时间。*/
+|-- CommunityStructure
+|   |-- CommunityDetection
+|   |   |-- AllObjectCommunityDetection.java  /*个类用于对所有对象进行社区检测。它首先从一个文件中读取 APK 文件的路径列表，然后对每个 APK 文件，执行社区检测操作。如果社区检测成功，它会记录下执行时间，并将时间写入到一个文件中。*/
+|   |   |-- CommunityFinding.java    /*这个类用于执行社区发现算法。输入为一个对象的反编译后的文件夹的路径，对其中的 SICG/ReducedGraph.dot 文件执行社区发现算法，包括 infomap、fast greedy、propagation 和 multilevel 四种算法，得到四种社团划分结果 python2.7*/
+|   |   `-- OneObjectCommunityDetection.java  /*这个类用于对单个对象进行社区检测。它首先执行社团发现算法将原图划分成为若干个子图，然后将划分结果存储到相应的文件夹中。最后，它会删除多余的文件，只保留 Community_Im 和 Community_Result_im.csv。*/
+|   `-- GraphData
+|       |-- CommunitySG.java   /*这个类用于由一个社团构建一个子图。它包含了一个子图和敏感系数。它的主要功能是初始化子图，计算子图的敏感系数，并将子图写入到文件中。由一个社团构建一个子图， 初始化对象时候数据并不保存,通过调用函数iniSubgraph 传入参数节点集合然后构建成一个子图,  通过调用函数iniSensitivityCoefficient 传入参数FamilyWeightScore对象来计算该子图的敏感系数*/
+|       |-- CommunityToGraphSet.java  /*这个类用于将社团划分结果列表进行解析，得到若干个子图，并对每一个子图的敏感系数进行了计算。它的主要功能是将子图集合写入到文件中。输入为一个 社团划分结果的List列表，将其划分成为若干个子图, 存储在graphScoreMap这个对象中，键表示该子图，值表示该子图的敏感系数*/
+|       |-- GenerateCommunitySubgraph.java   /*这个类用于分析通过四种不同社团划分算法得到的四个划分结果文件，并为每一个划分算法生成一个相应的文件夹，该文件夹中存储的是通过该社团划分算法得到的子图集合，每一个子图文件的命名中包含其敏感系数。输入为一个apk文件的反编译后的文件夹, 分析其通过四种不同社团划分算法得到的四个划分结果文件,将其进行分析并为每一个划分算法生成一个相应的文件夹，该文件夹中存储的是通过该社团划分算法得到的子图集合,每一个子图文件的命名中包含其敏感系数*/
+|       `-- MethodMolNo.java  /*这个类用于存储方法名和社团编号。它的主要功能是获取和设置方法名和社团编号。*/
+|-- ConstantVar
+|   |-- ConstantValue.java  /*这个类定义了一些常量值，包括文件路径、家族目录路径、社区检测 Python 文件路径、源和汇点文件路径等。它还包含了一些静态变量，如家族名称集合、颜色类别映射等。此外，它还提供了一些方法，如初始化颜色映射、初始化家族名称等*/
+|   `-- SourceAndSink
+|       |-- ReadSourceAndSinks.java  /*这个类用于读取源和汇点文件，并将文件中的方法信息存储在列表中。它的主要功能是初始化源和汇点列表，统计信息，转换数据，以及显示统计信息。*/
+|       `-- SSMethod.java  /*这个类用于表示源和汇点方法。它包含了方法的类别、包名、返回类型、方法名、参数列表、权限列表等信息。它的主要功能是解析方法字符串，获取和设置各个属性，以及生成实体方法字符串。*/
+|-- Demo
+|   |-- CommunityDetection.java  /*它接受一个 APK 文件的路径作为输入，然后对该 APK 文件执行社区检测操作。社区检测的结果会被存储在一个特定的文件中。 */
+|   |-- FeatureConstruction.java  /*接受一个 APK 文件的路径作为输入，然后对该 APK 文件进行特征构建。特征构建的结果会被存储在一个特定的文件中，并且会被用于后续的分类任务。 */
+|   `-- ModelGeneration.java  /*它接受一个 APK 文件的路径作为输入，然后对该 APK 文件进行模型生成。模型生成的结果会被存储在一个特定的文件中。SICG*/
+|-- Exp
+|   |-- ClassifyByKNN  
+|   |   |-- FamilyClusterInfo.java   //个类用于存储家族聚类信息。它包含了家族名称、家族目录路径、显著性图形映射和样本数量等信息。它的主要功能是初始化家族内的所有显著性子图以及其相应的支持度，存放在 sigGraphMap 中，以及存储该家族内所有样本与显著性子图的对应关系。
+|   |   |-- OneAPKResult.java  //这个类用于表示一个 APK 文件的结果。它包含了 APK 文件的路径、实际名称、预测名称和相似家族分数映射等信息。它的主要功能是初始化样本，完成对样本的反编译以及社区划分，以及计算该样本与指定家族的显著性子图的匹配结果。
+|   |   `-- analysisOneAPK.java  //这个类用于分析一个 APK 文件。它包含了文件路径、实际家族名称、预测家族名称、文件名、输出文件路径和显著性子图列表等信息。它的主要功能是反编译 APK 文件并生成相应的分析结果，进行社团划分，生成每一个算法的生成的子图集合，以及计算本待检测样本与一个 sigGraphAPK 中所调用的显著性子图的相似性匹配情况。
+|   |-- ClassifyByVector
+|   |   |-- APKSiggraphSet.java  //这个类用于存储一个 APK 文件的所有子图和显著性子图。它包含了 APK 文件的路径、实际家族名称、预测家族名称、文件名、输出文件路径和显著性子图列表等信息。它的主要功能是反编译 APK 文件并生成相应的分析结果，进行社团划分，生成每一个算法的生成的子图集合，以及存储该样本的所有生成子图和显著性子图。
+|   |   |-- Fregraph.java  //这个类用于表示一个特征，它包含了一个子图列表和一个权重。它的主要功能是获取特征的标签，判断一个子图是否在当前特征中，以及计算有效分值。
+|   |   |-- FregraphVector.java  //这个类用于表示一个特征向量，它包含了一个特征列表。它的主要功能是初始化特征列表，重新排序特征列表，获取所有特征子图的名称列表，以及写入特征空间。
+|   |   |-- Siggraph.java  //这个类用于表示一个显著性子图，它包含了一个子图、文件路径、家族名称、家族权重文件路径、支持度和家族大小等信息。它的主要功能是判断一个显著性子图是否与另一个显著性子图相似。
+|   |   |-- SiggraphFeature.java  //这个类表示一个特征，该特征由一个子图列表构成，列表中的所有子图的相似性都大于某个阈值。这个类的主要功能包括添加子图到特征中，判断一个子图是否可以添加到当前特征中，获取特征的字符串表示，判断一个子图是否在当前特征中，获取特征的标签，获取特征中指定家族的子图的有效分值，获取特征的熵，以及获取子图分值
+|   |   `-- SiggraphVector.java  //这个类表示一个显著性子图向量，它包含了一个显著性子图列表和一个特征列表。这个类的主要功能包括初始化显著性子图列表，构建特征向量，分配权重，显示特征，获取特征列表，以及获取所有特征子图的名称列表。 
+|   `-- HMRF
+|       |-- APKEdge.java  //这个类表示一个边对象，用于相似图模型中。它包含源节点和目标节点，以及权重。它重写了hashCode和equals方法，以便在集合中正确地处理这些边对象。
+|       |-- APKObject.java   //这个类表示一个APK样本，包含了APK的名称，特征，实际家族名称，预测家族名称等信息。它的主要功能包括初始化样本数据，添加邻居节点，计算相似性，计算概率分布等。
+|       |-- AllSamples.java  //这个类用于存储所有的样本，包括已知样本和测试样本。它的主要功能包括添加样本，初始化邻居，转换相似图等。
+|       |-- KnownSamples.java  //这个类用于存储已知的样本，它的主要功能包括添加样本，初始化邻居，转换相似图，计算家族相似性等。
+|       |-- TestSamples.java   //这个类用于存储测试样本，它的主要功能包括初始化数据，计算每个待检测样本的初始分配概率，初始化邻居，转换成相似图模型等。
+|       `-- TestSimGraph.java  //这个类表示一个测试集的相似图模型，它的主要功能包括添加节点，添加边，以及将相似图模型写入文件。
+|-- FlowModel
+|   |-- GenerateClassiferModel.java   //这个类用于生成分类器模型。它从训练数据集中读取数据，然后使用不同的算法（如 SVM，J48，KNN 和 RandomForest）来构建分类器模型，并将这些模型保存到文件中。
+|   |-- TestModel.java   //这个类用于测试模型。它首先初始化训练模型，然后对指定的 APK 文件进行处理。
+|   |-- TrainModel.java   //这个类用于训练模型。它初始化特征空间和分类器模型，并处理一个 APK 文件。它还包含一些辅助方法，如获取头部信息，获取一个家族向量，获取一个 APK 向量等。
+|   `-- wekaTest.java   //这个类用于测试 Weka 库的使用。它包含了一些方法，如训练模型，测试模型，添加实例到训练集，随机生成数字等。
+|-- GED
+|   |-- GEDofGraphs
+|   |   |-- Aggregate.java   //这个类包含了一些用于处理集合的静态方法，例如求两个集合的交集，将整数数组转换为集合，以及遍历一个映射并返回其键值对的列表。 
+|   |   |-- Edge.java   //这个类定义了一个边的数据结构，包含源节点、目标节点和权重。它提供了获取和设置这些属性的方法。
+|   |   |-- GEDSimTime.java  //这个类主要用于计算图编辑距离（Graph Edit Distance）的相似度和时间。它读取了一组图的数据，计算了它们之间的相似度，并将结果写入文件。
+|   |   |-- Index.java   //这个类使用了Kuhn-Munkres算法（也称为匈牙利算法）来找到最大匹配，用于计算图编辑距离。
+|   |   |-- KM.java   //这个类实现了Kuhn-Munkres算法，用于求解分配问题，即在权重矩阵中找到一组元素，使得它们的总和最大或最小，并且每行和每列只有一个元素被选中。
+|   |   |-- KuhnMunkres.java   //这个类也是实现了Kuhn-Munkres算法，用于求解分配问题。
+|   |   |-- Node.java  //这个类定义了一个节点的数据结构，包含节点的编号、名称、父节点列表、子节点列表、入边映射和出边映射。它提供了获取和设置这些属性的方法。
+|   |   |-- SimGED.java  //这个类用于计算两个图之间的图编辑距离，它读取了两个图的节点和边的数据，然后使用Kuhn-Munkres算法找到最佳匹配，最后计算出图编辑距离。
+|   |   `-- testGEDSim.java  //这个类是一个测试类，用于测试SimGED类的功能
+|   `-- MyTime
+|       |-- GEDGraphToDot.java   //这个类用于将 GED 图转换为 Dot 格式。它读取了 GED 图的节点和边的数据，然后将这些数据转换为 Dot 格式，并将结果写入文件。
+|       |-- SimGraphTime.java  //这个类用于计算图之间的相似度和计算时间。它读取了一组图的数据，计算了它们之间的相似度，并将结果和计算时间写入文件。
+|       `-- testOneGexfToDot.java   //这个类是一个测试类，用于测试 GEDGraphToDot 类的功能
+|-- GraphMap
+|   |-- APKGraphMap.java   //这个类用于处理 APK 文件的图映射。它读取了 APK 文件的节点和边的数据，然后将这些数据映射到一个新的图中，并将结果写入文件。此外，它还包含了一些辅助方法，如初始化样本数据，计算包名映射等。
+|   |-- AnalyzePackName.java   //这个类用于分析包名。它读取了一组节点的数据，然后将这些数据分析为包名，并将结果保存到一个映射中。
+|   |-- PackName.java   //这个类用于处理包名。它读取了一组类名的数据，然后将这些数据分析为包名，并将结果保存到一个映射中.
+|   `-- testAPKGraphMap.java   //这个类是一个测试类，用于测试 APKGraphMap 类的功能。
+|-- GraphSimilarity
+|   |-- CommunitySubGraph.java  //这个类表示一个社区子图。它包含了一个方法图（MethodGraph）对象，以及一些与子图相关的属性，如敏感分数（SensitiveScore）、平均敏感分数（avgSensitiveScore）等。它还包含了一些方法来设置和获取这些属性。
+|   |-- Dijkstra.java  //这个类实现了Dijkstra算法，用于计算图中两个节点之间的最短路径。它包含了一些方法来初始化图矩阵，计算节点之间的距离，以及计算相关分数。
+|   |-- FamilySubGraphSet.java   //输入为一个家族的根目录，以及相关的社团划分算法。通过一些选择条件挑选 分值高于既定阈值的子图集合： reduceGraphList，然后计算graphList所有元素两两之间的相似性，并构建相似性矩阵。由于 子图元素个数庞大，相似性计算开销较大，因此当1. 两个子图的分值比例小于 最小相似性阈值的时候，相似性为0
+|   |-- HierarchicalClustering
+|   |   |-- Cluster.java   //这个类表示层次聚类中的一个簇，每一个元素是一个社团子图，并且包含一个apkName和社团子图subgraph的映射列表。
+|   |   |-- ClusterMatrix.java  //这个类用于层次聚类算法，输入为一个相似性矩阵以及元素列表，通过不停地更新迭代矩阵得到最终的相似性矩阵以及簇列表。 
+|   |   `-- FamilyClusterResult.java   //这个类用于处理一个家族的根目录，例如 ADRD/，以及社团划分算法的选择，例如im。输出为在该家族目录 ADRD/FamilyInfo/Im/ 目录下，Cluster文件夹中存放的都是该家族在特定输入阈值下的代表性子图。另外两个文件 *      ACMap.txt:    对应的是apkName   :     ClusterID*      CAMap.txt:    对应的是ClusterID   :     apkName#subgraphName
+|   |-- KM
+|   |   `-- KM.java  //这个类实现了Kuhn-Munkres算法，也被称为匈牙利算法，用于求解分配问题。在权重矩阵中找到一组元素，使得它们的总和最大或最小，并且每行和每列只有一个元素被选中。这个类包含了初始化函数，用于设置和初始化相关的变量和数据结构。它还包含了用于执行Kuhn-Munkres算法的函数，如km()，hasPerfectMatch()，findAugumentPath()等。此外，它还包含了一些辅助函数，如max()和min()，用于计算两个数的最大值和最小值。 
+|   |-- KMeans
+|   |   `-- ClusterKmeans.java   //个类实现了 K-means 聚类算法。它首先初始化一个空的聚类列表，然后对输入的子图列表进行遍历。对于每一个子图，它会计算该子图与已知簇的相似度，如果相似度大于阈值，则将该子图加入到相应的簇中；如果新来的子图元素并不与任意一个簇相似，那么新建一个簇，将该子图作为该新簇的第一个元素存储。在所有子图都被处理后，它会对每个簇进行支持度计算，移除支持度低于阈值的簇。最后，它提供了获取聚类结果的方法。
+|   |-- SubGraphSet.java  //这个类表示一个子图集合。它包含了一个子图列表（graphList），以及一些与子图集合相关的属性，如大小（size）、总敏感分数（totalSensitiveScore）等。它还包含了一些方法来初始化子图集合，以及判断是否满足最小分数等
+|   |-- SubGraphSetSimilarity.java   //这个类用于计算两个子图集合之间的相似性。它包含了两个子图集合（srcSubGraphSet和dstSubGraphSet），以及一个相似性矩阵（simMatrix）。它还包含了一些方法来计算相似性矩阵，初始化总分数，以及计算最大相似性等。输入为源子图集合文件以及目的子图集合文件，以及相应家族权重列表，输出为子图集合之间的相似性，原本用于计算两个APK之间的相似性，但是由于  良性部分影响较大,该计算效果较差
+|   `-- SubGraphSimilarity.java  //这个类用于计算两个子图之间的相似性。它包含了两个子图（srcGraph和dstGraph），以及一些与敏感方法相关的集合（如srcSensitiveMethodSet、dstSensitiveMethodSet等）。它还包含了一些方法来初始化敏感函数集合，计算节点之间的相似性，以及计算余弦相似性等。输入为两个子图，以及相应的家族权重列表，输出为这两个子图的相似性分值 
+|-- Journal
+|   |-- APKSim
+|   |   |-- APKObj.java   //这个类表示一个 APK 对象。它包含了一些属性，如输入字符串，APK 文件 ID，向量列表，以及 APK 相似图。它还包含了一些方法，如添加一个相似的 APK，获取最大相似度，计算余弦相似度等。
+|   |   |-- ClusterAPK.java  //这个类表示一个 APK 集群。它包含了一个 APK 对象列表。
+|   |   |-- FalObj.java   //这个类表示一个家族对象。它包含了一个 APK 对象列表，家族名称，文件路径，以及 APK 相似图。它还包含了一些方法，如添加一个 APK，初始化家族对象，计算 APK 相似度，存储 APK 相似图为 dot 格式，存储 APK 相似图为 gexf 格式等。
+|   |   |-- GetConnectedGraph.java   //这个类用于获取连接图。它包含了一些静态方法，如获取一个家族的连接图，执行命令等。 
+|   |   |-- GroupAPK.java  //这个类表示一个 APK 组。它包含了一个 APK 对象列表，以及 APK 相似图。它还包含了一些方法，如添加一个 APK，计算 APK 相似度，存储 APK 相似图为 dot 格式等。
+|   |   |-- ProcessAllFal.java  //这个类用于处理所有的家族。它包含了一些静态方法，如初始化家族，写入 APK 结果等。
+|   |   |-- StatisticOneFal
+|   |   |   |-- APKScore.java  //这个类用于处理 APK 文件的分数。它读取了一个分数文件，然后将这些数据保存到一个映射中。
+|   |   |   |-- OneFal.java  //这个类用于处理一个家族的信息。它读取了一个家族的目录，然后将这些数据保存到一个列表中。此外，它还包含了一些辅助方法，如初始化组列表，获取结果等。
+|   |   |   |-- OneGroup.java   //这个类用于处理一个组的信息。它读取了一个组的文件，然后将这些数据保存到一个列表中。此外，它还包含了一些辅助方法，如设置最大相似值等。
+|   |   |   |-- statisticAllFal.java  //这个类用于处理所有家族的信息。它读取了一个目录，然后将这些数据保存到一个列表中。此外，它还包含了一些辅助方法，如初始化家族，写入结果等。
+|   |   |   `-- testOneGroup.java  //这个类是一个测试类，用于测试 OneGroup 类的功能。
+|   |   `-- testCosSim.java  //这个类是一个测试类，用于测试余弦相似度的计算。
+|   |-- FregraphFeature
+|   |   `-- Statistic
+|   |       |-- GeinimiPackage.java   //这个类用于处理 Geinimi 包。它包含了一些静态方法，如 gatherPackage(String srcDir)，writeResut(String writeFilePath)，extractPack(CommunitySubGraph communitySubGraph)，containAPI(CommunitySubGraph communitySubGraph)。这些方法主要用于收集包信息，提取包，检查是否包含 API，并将结果写入文件。
+|   |       `-- StatisticInfo.java   //这个类用于统计信息。它包含了一些静态方法，如 NodeInSG()，writeFile(String line)，NumSenSubgraph()。这些方法主要用于处理家族目录下的文件，统计敏感子图的数量，以及将统计结果写入文件。 
+|   `-- TrainSize
+|       |-- OneWekaFileResult.java   //这个类用于处理一个Weka文件的结果。它读取了一个输入文件，并将这些数据保存到四个列表中，分别是 SVMList，RFList，J48List 和 KNNList。这些列表分别存储了 SVM，随机森林，J48 和 KNN 的结果。 
+|       |-- StaticalWekaResult.java  //这个类用于处理所有Weka结果的统计信息。它读取了一个目录，然后将这些数据保存到一个列表中。此外，它还包含了一些辅助方法，如获取平均列表，写入结果等。
+|       `-- wekaTest.java  //这个类用于进行Weka测试。它包含了一些方法来训练模型，测试模型，添加实例到训练集等。此外，它还包含了一些方法来获取测试数据，随机生成数字等。
+|-- PermissionAPIComparison
+|   |-- CopyAndroidXMLFile.java   //这个类用于复制指定文件夹中的权限配置文件到目标文件夹中。它包含了一些静态方法，如 cpOneFal(File falFile)，exeCmd(String cmd)。这些方法主要用于处理家族目录下的文件，复制权限配置文件，并执行命令。拷贝出制定文件夹中的权限配置文件到目的文件夹中
+|   `-- CopySensitiveAPIs.java   //这个类用于复制指定文件夹中的敏感API文件到目标文件夹中。它包含了一些静态方法，如 cpOneFal(File falFile)，exeCmd(String cmd)。这些方法主要用于处理家族目录下的文件，复制敏感API文件，并执行命令。拷贝出制定文件夹中的敏感API文件到目的文件夹中
+|-- SmallSize
+|   |-- FregraphFeature.java  //这个类表示一个频繁图特征。它包含了一些属性，如文件路径，训练自身家族数量，训练其他家族数量，测试数量，类型，子图和权重。它还包含了一些方法，如判断是否与给定的特征相似。 
+|   |-- GenerateTrainFile.java   //这个类用于生成训练文件。它读取了一个特征文件和一个家族目录，然后对每个 APK 进行处理，生成一个向量字符串，最后将这个字符串写入到一个新的文件中。 
+|   |-- MergeFeatureSpace.java   //这个类用于合并特征空间。它读取了一个训练文件和一个测试文件，然后初始化训练特征列表和测试特征列表，合并这两个列表，最后将合并后的特征空间写入到一个新的文件中。
+|   `-- OldNewFeature.java   //这个类用于比较旧的家族和新的家族的特征。它读取了一个旧的家族目录和一个新的家族目录，然后对每个家族进行处理，计算相同的子图数量，最后将结果写入到一个新的文件中。
+|-- SubgraphsInDifferentFamily
+|   |-- sigGraphAPK.java   //这个类表示一个 APK 中所有调用的敏感子图。它包含了一些属性，如 APK 文件路径，调用的敏感子图列表，以及总分数。它还包含了一些方法，如添加一个敏感子图，获取信息等。存储一个样本中对应的所有调用的敏感子图
+|   |-- sigsubgraphFalSimilarity.java  //输入为sigsubgraphInOneFal 类的两个对象，遍历第一个家族的所有显著性子图，计算其与第二个家族的所有显著性子图的相似性，如果相似性大于阈值，则simGraphNum++ 由于在计算相似性的时候需要输入一个家族的分值列表，因此会计算两次，分别将第一个家族和第二个家族的分值列表进行输入，并将结果存储到log中。
+|   `-- sigsubgraphInOneFal.java  // 这个类用于分析一个家族的显著性子图。它读取了一个家族的显著性子图分析结果的文件夹，然后将每一个显著性子图以及其支持度存储到一个映射中。输入为一个家族显著性子图分析结果的文件夹，例如ADRD/FamilyInfo/Im--0.5/
+|-- TFIDF
+|   |-- APKInfo.java  //这个类用于获取一个 APK 的信息。它读取了一个 APK 的信息文件，然后初始化敏感方法列表。
+|   |-- AllFamilyInfo.java   //这个类用于获取所有家族的信息。它读取了一个所有家族的目录，然后初始化所有家族的信息，包括每个家族的敏感方法数量，以及每个敏感方法在所有家族中的数量。它还包含了一些方法，如写入家族信息。
+|   |-- FamilyInfo.java   //这个类用于获取一个家族的信息。它读取了一个家族的目录，然后初始化 APK 信息列表和敏感方法数量映射。它还包含了一些方法，如计算每个敏感方法的权重，写入家族信息。
+|   `-- SensitiveMethod.java   //这个类表示一个敏感方法。它包含了一些属性，如方法名，类型，类别。它还包含了一些方法，如获取字符串表示，判断是否相等，获取哈希码。
+|-- Test
+|   |-- GenerateSourceGraphDot.java  //这个类用于生成源图的 dot 文件。它读取了一个家族的目录，然后对每个 APK 进行处理，将其源图转换为 dot 文件。
+|   |-- ReConstructSensitiveFile.java   //这个类用于重构敏感文件。它读取了一个源文件，然后将不包含 "NO_CATEGORY" 的行保存到一个列表中，最后将这个列表写入到一个新的文件中。
+|   |-- testAllApksCandicateFal.java  //这个类用于测试所有 APK 的候选家族。它读取了一个家族的目录，然后对每个 APK 进行处理，如果 APK 在候选家族中，计数器增加。
+|   |-- testAnalysisOneApk.java  //这个类用于分析一个 APK。它读取了一个 APK 文件，然后显示其结果。如果结果与预期相同，计数器增加。计算每一个待检测APK与已知家族的相似性，从而将其划分到相应家族中
+|   |-- testDeleteTrain.java   //这个类用于删除训练数据。它读取了一个目录，然后删除该目录下的 "apktool" 和 "FamilyInfo" 文件夹。
+|   |-- testDijkstra.java   //这个类用于测试 Dijkstra 算法。它创建了一个边的二维数组，然后使用 KM 类的 km 方法进行处理，最后输出结果。
+|   |-- testFalSim.java   //这个类用于测试家族的相似性。它读取了两个家族的目录，然后计算这两个家族的相似性。
+|   |-- testGexfToGraph.java  //这个类用于测试 GexfToGraph 类。它读取了一个 gexf 文件，然后使用 GexfToGraph 类将其转换为图。
+|   |-- testKM.java   //这个类用于测试 KM 算法。它创建了一个边的二维数组，然后使用 KM 类的 km 方法进行处理，最后输出结果。
+|   |-- testKnownSamples.java   //这个类用于测试已知样本。它读取了一个训练文件和一个测试文件，然后初始化概率和邻居，最后输出结果。 
+|   |-- testOneNodeSim.java   //个类用于测试一个节点的相似性。它读取了两个 gexf 文件和一个权重分数文件，然后计算这两个图的相似性.
+|   `-- testOutput.java   //这个类用于测试输出。它接收一个参数，然后将其输出。
+|-- Util
+|   |-- BasicStatisticExperiment
+|   |   |-- DiffFalSiggraph.java   //这个类用于计算不同家族之间显著性子图的相似性。对于每一个家族，它计算其与其他家族显著性子图的相似性，并将结果存储在其 Im--0.5/familyDiff 中。
+|   |   |-- FamilyInfo
+|   |   |   |-- BasicInfoPerFamily.java  //这个类用于获取每个家族的基本信息，例如平均子图个数等等。它读取了一个所有家族的目录，然后初始化所有家族的信息，包括每个家族的敏感方法数量，以及每个敏感方法在所有家族中的数量。它还包含了一些方法，如写入家族信息。
+|   |   |   |-- DeleteFamilyInfo.java  //这个类用于删除家族信息。它读取了一个所有家族的目录，然后删除每个家族的信息。
+|   |   |   `-- MvClusterResult.java  //这个类用于移动聚类结果。它读取了一个所有家族的目录，然后将每个家族的聚类结果移动到指定的目录。
+|   |   |-- GenerateTrainFile.java   //这个类用于生成训练文件。它读取了一个特征文件和一个家族目录，然后对每个 APK 进行处理，生成一个向量字符串，最后将这个字符串写入到一个新的文件中。 
+|   |   `-- StatisticFamilySubgraph.java   //这个类用于统计家族子图。它读取了一个家族的目录，然后初始化 APK 信息列表和敏感方法数量映射。它还包含了一些方法，如计算每个敏感方法的权重，写入家族信息。
+|   |-- FamilyStatistic
+|   |   |-- CalculateAllFamilyCandicates.java  //这个类用于计算每个家族的候选家族。它读取了一个所有家族的目录，然后对每个家族进行处理，计算其候选家族，并将结果写入到 FamilyInfo 文件夹中的 CandicateFamilies 文件夹中。实验第三步，计算候选家族：计算每一个家族成员实例的候选家族，并写入FamilyInfo文件夹中的CandicateFamilies文件夹中，命名方式为top=k.csv, 其中k为 候选家族的数量
+|   |   |-- CalculateFamilySensitvieMethodWeight.java  //这个类用于计算每个家族中每个敏感函数的权重。它读取了一个所有家族的目录，然后初始化所有家族的信息，包括每个家族的敏感方法数量，以及每个敏感方法在所有家族中的数量。它还包含了一些方法，如写入家族信息。 实验第二步，　计算敏感函数权重，计算每一个家族中每一个敏感函数的权重，并写入在家族文件夹FamilyInfo中的MethodWeight.txt中
+|   |   |-- CommunityDetection.java   //这个类用于进行社区检测。它使用了 AllObjectCommunityDetection 类来进行社区检测。
+|   |   |-- DeleteAllFile.java  //这个类用于删除所有文件。它读取了一个所有家族的目录，然后删除每个家族的信息。 
+|   |   |-- DirAnalysis.java  //这个类用于分析目录。它读取了一个目标文件夹，文件夹中所有对象均为apk文件，新建一个apktool文件，对文件夹内所有的对象均反编译，并且生成相应的分析文件。 整个实验第一步：反编译，输入为一个目标文件夹，文件夹中所有对象均为apk文件，新建一个apktool文件，对文件夹内所有的对象均反编译，并且生成相应的分析文件
+|   |   |-- FeatureIncreasePerfal.java   //这个类主要用于分析每个家族的特征增长。它首先初始化了一个家族集合，然后对每个家族进行处理，添加每个家族的特征。具体来说，它会读取每个家族的敏感方法权重信息，然后对每个家族的显著性子图进行处理，如果子图与已有的子图列表中的任何一个子图的相似性大于0.95，那么就不会添加这个子图，否则就会将这个子图添加到子图列表中。最后，它会输出子图列表的大小，即特征的数量。
+|   |   `-- GetFamilyClusterResult.java   //这个类主要用于获取每个家族的聚类结果。它首先定义了一个支持度集合，然后对每个支持度进行处理，对每个家族进行处理，生成每个家族的子图聚类结果。具体来说，它会读取每个家族的目录，然后使用 FamilyClusterResult 类来生成聚类结果。
+|   `-- Tool
+|       |-- DirDelete.java  //这个类用于删除一个目录及其所有子目录和文件。它接收一个 File 对象作为输入，然后递归地删除所有子目录和文件，最后删除输入的目录。
+|       |-- FileSame.java  //这个类用于比较两个文件是否相同。它读取两个文件的内容，然后逐行比较。如果文件的行数或者任何一行的内容不同，那么这两个文件就被认为是不同的。 
+|       |-- MapSort.java   //这个类用于按值对 Map 进行排序。它接收一个 Map 作为输入，然后返回一个按值排序的 Map.Entry 的列表。 
+|       |-- QuickSort.java   //这个类实现了快速排序算法。它可以对一个 double 数组进行排序。 
+|       `-- Weka.java   //这个类用于训练和测试四种不同的 Weka 分类器：SVM，Random Forest，J48 和 KNN。它首先从 ARFF 文件中读取训练数据和测试数据，然后训练分类器，并使用测试数据来测试分类器的性能。
+`-- tree.txt
+
+41 directories, 141 files
+
+
+目前：每个family/:
+1.372w2jnkwnskaj.apk
+2.apktool/
+3.FamilyInfo/
+
+apktool/:
+372w2jnkwnskaj.apk/
+AndroidManifest.xml  SICG/
+
+SICG/:
+Community/        ReducedGraph.dot   Sink.txt          Source.txt
+Information.txt  ReducedGraph.gexf  SourceGraph.gexf
+
+Community/:
+空
+
+FamilyInfo/:
+MethodNumber.txt  MethodWeight.txt
+
+MethodNumber.txt这个文件包含了每个敏感方法及其在特定家族中的出现次数，以及它在所有样本中的出现次数。
+每个敏感方法在所有家族中的数量。它还包含了一些方法，如写入家族信息。 实验第二步，　计算敏感函数权重，计算每一个家族中每一个敏感函数的权重，并写入在家族文件夹FamilyInfo中的MethodWeight.txt中
+
+Paper:
+1.Observation 1:Android malware usually invokes sensitive
+application program interface (API) calls that operate on sensi-
+tive data to perform malicious activities
+2.Malware and its variants within the same
+family invoke sensitive API calls by following similar pat-
+terns even if their codes may be obfuscated.
+
+By exploiting the above two observations, we first distill
+program semantics into function call graph (FCG) repre-
+sentation and assign different weights to different sensitive
+API calls with a term frequency-inverse document fre-
+quency (TF-IDF)-like approach (see Section II-A for details).
+TF-IDF is a numerical statistic that evaluates the importance
+of a word to a document in a collection or corpus
+利用上述两个观察结果，我们首先将程序语义提炼为函数调用图(FCG)表示，并对不同的敏感性分配不同的权重
+API调用与术语频率逆文档频率(TF-IDF)类似的方法(参见第II-A节了解详细信息)。
+TF-IDF是一种数值统计，用于评估集合或语料库中单词对文档的重要性.
+1) We propose a clustering-based approach to extract common malicious behavior in each family and to address the inaccurate separation of malicious components and the 
+legitimate part of repackaged apps. Thus, we can reduce the side-effects of the legitimate part in the malware.
+1)我们提出了一种基于聚类的方法来提取每个家族中的常见恶意行为，并解决恶意组件与重新包装应用程序的合法部分不准确分离的问题。因此，我们可以减少恶意软件中合法部分的副作用
+
+2) For the different implementations of the same functionality, we propose a weighted-
+sensitive-API-call-based graph matching approach to calculate
+the similarity between graphs generated by community detec-
+tion algorithms. Community detection algorithms are used to
+determine whether or not a graph has community structure
+if the nodes of the graph can be easily grouped into sets
+of nodes, such that each set of nodes is internally densely
+connected. Our approach can detect homogeneous malicious
+behavior while tolerating minor differences in implementation,
+such as function renaming and junk-code insertion. Sensi-
+tive API calls constitute only a small portion of the entire
+Android API calls, and they cannot be easily obfuscated by
+existing typical obfuscation techniques, whereas the names
+of user-defined functions are usually obfuscated as a, b,
+or c.
+对于相同功能的不同实现，我们提出了一种基于加权敏感api调用的图匹配方法来计算社区检测算法生成的图之间的相似度。共同体检测算法用于判断图是否具有共同体结构，如果图的节点可以很容易地分组为节点集，使得每个节点集内部紧密连接。我们的方法可以检测同类恶意行为，同时容忍实现上的微小差异，比如函数重命名和垃圾代码插入。敏感API调用只占整个Android API调用的一小部分，它们不能被现有的典型混淆技术轻易混淆，而用户定义函数的名称通常被混淆为a、b或c。
+
+
+一、Preprocessing
+ First, different weights are assigned to each sensitive API call by using
+a TF-IDF-like approach to differentiate their corresponding
+importance given that the importance of the sensitive API calls
+differs across different families. Second, to depict the program
+semantics of an app, an FCG is constructed to represent the
+app on the basis of its disassembled code. Third, given that
+the direct analysis of the FCG is time consuming because it
+usually contains thousands of nodes, the FCG is simplified into
+a sensitive API call related graph (SARG) (Definition 1) by
+retaining only sensitive API call nodes and their parent nodes.
+Therefore, the malicious behaviors of the apps are maintained,
+whereas the complexities of the graph models are reduced.
+首先，通过使用类似tf -idf的方法为每个敏感API调用分配不同的权重，以区分其相应的重要性，因为敏感API调用的重要性基于其反汇编代码。
+其次，为了描述应用程序的程序语义，构造FCG来表示仅保留敏感API调用节点及其父节点。
+第三，考虑到FCG的直接分析是耗时的，因为它通常包含数千个节点，FCG被简化为一个敏感的API调用相关图(SARG)(定义1)，不同的家族不同。（已完成）
+
+二、Fregraph Generation
+In the Fregraph Generation stage, fregraphs are produced
+to denote the common malicious behaviors shared by mal-
+ware within the same family. To easily locate the common
+functionalities of different malware and reduce the complex-
+ity of graph similarity calculation, the SARG is initially
+divided into a set of subgraphs using community detection
+algorithms [17]–[20]. Specifically, subgraphs with sensi-
+tive API call nodes are designated as sensitive subgraphs
+(Definition 2). Using subgraph matching and clustering tech-
+niques, the sensitive subgraphs used by most samples in one
+family are defined as the fregraphs (Definition 3) of a specific
+family.
+在Fregraph Generation阶段，生成Fregraph来表示同一家族恶意软件共有的常见恶意行为。为了方便地定位不同恶意软件的共同功能并降低图相似度计算的复杂性，我们首先使用社区检测算法将SARG划分为一组子图[17]-[20]。具体来说，具有敏感API调用节点的子图被指定为敏感子图(定义2)。使用子图匹配和聚类技术，将一个族中大多数样本使用的敏感子图定义为特定族的fregraph(定义3)。
+1) Community Detection:用Networkx（一种用于复杂网络计算的软件包）实现算法infomap进行社区检测算法。考虑到社区检测算法划分的大所属子图与敏感数据没有关系，他们可能对恶意软件分类提供的帮助不大。因此，我们定义了敏感子图SSG，Sensitive Subgraph：使用社区检测算法从SARG中划分出来的子图，至少包含一个敏感API调用节点。在来自同一SARG的任何两个敏感子图中不存在公共点。
+2) Subgraph Matching:To quantify the similarity of two sensitive subgraphs, 
+we propose a novel weighted-sensitive-API-call-based approach that can detect the homogeneous 
+app behavior of malware within the same family and can tolerate minor differences in implementation.
+Step 1 (Construct Distance Matrices for Two Subgraphs):
+We initially construct a distance matrix for each subgraph,
+which is used to measure the relations among different sen-
+sitive API call nodes in the specific subgraph
+Step 2 (Calculate the Similarity of Sensitive Nodes): To
+formalize the structural role of a sensitive API call node in
+a subgraph, we embed it into a vector with t dimensions
+through Eq. (6). The value for each dimension is calculated
+on the basis of the shortest path distance between the current
+sensitive API call node and other sensitive API call nodes.
+Then, the similarity of the same sensitive API node in sg1 and
+sg2 is denoted as ns(vi ) and is measured through a standard
+cosine metric in Eq. (7)
+Step 3 (Calculate the Similarity of Subgraphs): We calculate
+si m f (sg1, sg2) with a normalized weighted sum of the cosine
+distances among nodes in the intersection of two subgraphs
+given that each sensitive API call node is assigned with a
+weight to indicate its importance to a specific family f
+
+3) Subgraph Clustering:
+Clustering of Sensitive Subgraphs 
+Input:SG f denotes the set of sensitive subgraphs in family f .
+ denotes the similarity threshold value.=0.8
+
+Output:C denotes the set of output clusters and each cluster
+contains a set of similar sensitive subgraphs.
+
+三、Feature Construction
+In the Feature Construction stage, a feature vector is constructed for each app. On this basis, known machine learning algorithms can be applied to perform the familial classification task. To this end, the fregraphs of all known families are embedded in a feature space, and each fregraph is assigned with a weighted score to indicate its significance for malware familial analysis.
+在Feature Construction阶段，为每个app构建一个特征向量。在此基础上，可以应用已知的机器学习算法来执行家族分类任务。为此，将所有已知家族的谱图嵌入到特征空间中，并为每个谱图分配加权分数，以表明其对恶意软件家族分析的重要性。
+
+
+
+
+
+
+#########################################################################
+
+对于GT MalgenomeGT/DroidKungFu/   第一步DirAnalysis.java 
+DroidKungFu1~4/下生成apktool/以apk命名的文件夹025a0a93f4796e05c454bc181b8fd059245de539.apk/AndroidManifest.xml  SICG/Information.txt  ReducedGraph.dot  ReducedGraph.gexf  Sink.txt  SourceGraph.gexf  Source.txt
+SourceGraph.gexf 完整的函数调用关系图
+ReducedGraph.gexf　约减的函数调用关系图的 通过调用ReduceGraph类，基于敏感源节点和敏感目的节点，依次加入其父节点至新的网络中
+source.txt　敏感源节点列表
+sink.txt　敏感目的节点列表
+Information.txt	该文件的基本相关信息，包括文件名，smali文件数目，节点个数，节点边数，敏感源节点个数，敏感目的节点个数
+得到CG
+
+
+第二步 CalculateFamilySensitvieMethodWeight.java
+DroidKungFu1~4/下生成FamilyInfo/
+计算每一个家族中每一个敏感函数的权重，并写入在家族文件夹FamilyInfo中的MethodWeight.txt中
+对于MethodWeight.txt，是在FamilyInfo.java 中的
+		public void writeMethodWeightFile(String writeString, Map<SensitiveMethod, Integer> allMap, int totalNum){
+			try {
+				File file=new File(writeString);
+				FileWriter fWriter=new FileWriter(file);
+				BufferedWriter bWriter=new BufferedWriter(fWriter);
+				for(int i=0;i<methodWeightList.size();i++){
+					Entry<SensitiveMethod, Double> entry=methodWeightList.get(i);
+					DecimalFormat    df   = new DecimalFormat("######0.000");   
+					String value=df.format(entry.getValue());
+					int numInFal=this.methodNumberMap.get(entry.getKey());
+					int numInAll=allMap.get(entry.getKey());
+					
+					String lineString = entry.getKey().getString()+"#"+value+"#"+numInFal+"/"+sampleNumber+"#"+numInAll+"/"+totalNum+"\n";
+					bWriter.write(lineString);
+				}
+				bWriter.close();
+				fWriter.close();
+			} catch (Exception e) {
+				// TODO: handle exception
+				e.printStackTrace();
+			}
+
+
+
+第三步 CommunityDetection.java
+采用社团划分算法将apk原图划分成为若干个子图,将划分结果存储到SICG/Community/Community_Im以及Community_Result_im.csv
+Community_Im文件夹中存储的是通过社团划分算法得到的子图集合,每一个子图文件的命名中包含其敏感系数
+实现是直接调用类AllObjectCommunityDetection：对于每个family,获取/FamilyInfo/MethodWeight.txt，在对于一个family下的每个apk, 调用OneObjectCommunityDetection类：
+1）首先调用CommunityFinding，将apk下的SICG/ReducedGraph.dot带入python文件
+它执行了对有向图的各种分析和操作，例如：
+
+从文件中读取图数据并构建有节点和加权边的有向图。
+计算基本图属性（例如，节点数、边数和边的加权和）。
+分析调用频率与边或节点之间的相关性。
+为给定数据生成累积和互补累积分布函数。
+估计幂律分布的指数。
+代码中包含了对图形数据的创建、修改、分析和输出的操作，但没有直接的执行语句（如if __name__ == "__main__":块），因此直接运行这段代码不会产生任何输出。输出取决于这些函数如何被调用和使用，包括：
+
+图的基本信息（节点数、边数等）。
+概率密度函数、累积密度函数、补充累积分布函数的计算结果。
+调用关系和节点相关性的分析结果。
+生成SICG/Community/Community_Result_im.csv
+2）调用GenerateCommunitySubgraph类：对经过上一步的apk,将其SICG/ReducedGraph.dot带入CommunityToGraphSet类：输入为一个 社团划分结果的List列表，将其划分成为若干个子图，存储在graphScoreMap这个对象中，键表示该子图，值表示该子图的敏感系数
+在Community_Im/中生成（它获取CommunitySG对象的编号字符串subNoString，并构造一个新的字符串writeString，这个字符串包含文件夹路径、平均分数、分数和编号，它们之间用"--"分隔，并以".gexf"作为文件扩展名。）
+
+Check:/home/QiuYu/dataset/MalgenomeGT/DroidKungFu3/apktool/69b1e68896de14f63040322a29409847d2b544a3.apk  smali文件损坏，故删除
+
+ (Sensitive Subgraph): It is a subgraph divided
+from SARG using the community detection algorithm and
+contains at least one sensitive API call node. No common node
+exists in any two sensitive subgraphs from the same SARG.
+通过社区检测算法并删除不必要的节点，得到SSG。√
+
+GetFamilyClusterResult.java      给每一个家族分析其聚类结果，函数OneFamilyClusterResult生成一个家族的子图聚类结果
+对于每个family,调用FamilyClusterResult:
+ *      输入为一个家族的根目录， 例如 ADRD/ , 以及社团划分算法的选择， 例如im  
+ *      输出为在该家族目录 ADRD/FamilyInfo/Im/  目录下，Cluster文件夹中存放的都是 该家族在特定输入阈值下的代表性子图
+ *      另外两个文件 
+ *      ACMap.txt:    对应的是apkName   :     ClusterID
+ *      CAMap.txt:    对应的是ClusterID   :     apkName#subgraphName
+
+ FamilySubGraphSet/  调用SubGraphSet/ 调用CommunitySubGraph
+ /*
+ *      输入为一个家族的根目录，以及相关的社团划分算法
+ *      通过一些选择条件挑选 分值高于既定阈值的子图集合： reduceGraphList，
+ *      然后计算graphList所有元素两两之间的相似性，并构建相似性矩阵
+ *      由于 子图元素个数庞大，相似性计算开销较大，因此当
+ *      1. 两个子图的分值比例小于 最小相似性阈值的时候，相似性为0
+ *      
+ */
+
+第四步 Clustering of SSG 算法：
+Input: the set of SSGs in family f
+       E the similarity threshold value=0.8
+Output: C denotes the set of output clusters and each cluster contains a set of similar SSG
+算法1列出了敏感子图聚类的步骤，以f族敏感子图的一组为输入，相似度阈值为e。算法的输出为C，表示一组输出聚类。
+每个聚类包含一组相似的敏感子图。
+首先，C初始化时只有一个聚类C1 = {sgi)。然后依次计算SGf中所有其他子图，检查C中是否存在集群，当前子图可以加入到C中。
+为此，我们首先计算当前子图sgi与c中每个聚类的相似度，子图sgi与聚类cj的相似度记为sim f(sgi, cj)，这是基于sg的平均相似度得到的;
+cj。
+然后，我们选择与sgi相似度最高的聚类c'。如果相似度不小于e，则在c'中添加sgi，或者在c中创建并添加仅包含sgi的新集群。
+
+在代码中的E是什么？ f the average similarity of sgi with all the subgraphs in cluster是更新的
+
+GetFamilyClusterResult.java 是给每一个家族内部生成子图聚类结果，得到的结果是什么？
+对于每个家庭，调用FamilyClusterResult： init cluster list : 1)首先调用FamilySubGraphSet类，
+在这个类中，首先初始化SubgraphSetList列表：
+对于这个家庭下面的apk，将每一个样本中的满足条件的子图存储在subgraphSet中（满足条件：0.058--0.173--76.gexf，前面的参数大于minAvgGraphScore，后面的参数大于minTotalGraphScore，默认情况下两个参数阈值均为0.0D,即将不包含敏感函数节点的子图删除）
+subGraphSetList.add(subGraphSet);是所有满足条件的子图的list
+FamilySubGraphSet类第二步是初始化graphList：将subGraphSetList中的所有子图集合合并到graphList中，此时graphList中的元素为一个家族所有的包含敏感节点的子图
+FamilySubGraphSet类第三步是删除不满足条件的子图，从graphList中删除敏感系数小于阈值的子图。
+2)然后ClusterKmeans：类实现了 K-means 聚类算法。它首先初始化一个空的聚类列表，然后对输入的子图列表进行遍历。对于每一个子图，它会计算该子图与已知簇的相似度，如果相似度大于阈值，则将该子图加入到相应的簇中；如果新来的子图元素并不与任意一个簇相似，那么新建一个簇，将该子图作为该新簇的第一个元素存储
+这个类中的过程是paper中Clustering of Sensitive Subgraphs in family f  得到一个家族的Clusterslist
+最后结果是在每个family文件夹下得到Cluster/   /CAmap.txt   /ACmap.txt   /log.txt
+
+
+第五步 SubGraphSimilarity：
+SubGraphSimilarity.java 文件中定义了一个名为 SubGraphSimilarity 的类，该类主要用于计算两个子图之间的相似性。以下是每个函数的详细解析：  
+public SubGraphSimilarity(MethodGraph sGraph, MethodGraph dGraph, FamilyWeightScore weightScore) {}：这是一个构造函数，接收两个 MethodGraph 对象和一个 FamilyWeightScore 对象作为参数。它初始化 srcGraph 和 dstGraph，并调用 iniSensitiveSet() 和 AndSetNodesSim() 方法。  
+public void iniSensitiveSet() {}：这个函数初始化敏感函数集合。它遍历 srcGraph 和 dstGraph 中的所有节点，如果节点类型不是 "Normal"，则将节点的 common string 添加到相应的敏感方法集合中。然后，它初始化 andSensitiveMethodSet 和 orSensitiveMethodSet。  
+public double AndSetNodesSim() {}：这个函数计算敏感函数集合的交集中的元素节点在两个图中的相似性，并返回相似性分值。  
+public double oneNodeSim(String imNodeCommonString) {}：这个函数计算一个节点在两个图中的相似性。它首先获取 orSensitiveMethodSet 中的所有元素，然后使用 Dijkstra 算法计算源图和目标图中每个节点到其他所有节点的最短路径，最后计算并返回余弦相似度。  
+public Double Cosine(ArrayList<Double> srcVector, ArrayList<Double> dstVector) {}：这个函数计算两个向量的余弦相似度。它首先计算两个向量的模，然后计算两个向量的点积，最后返回两者的比值。  
+public MethodGraph getSrcGraph() {}，public void setSrcGraph(MethodGraph srcGraph) {}，public MethodGraph getDstGraph() {}，public void setDstGraph(MethodGraph dstGraph) {} 等：这些都是 getter 和 setter 方法，用于获取和设置类的属性。  
+以上是 SubGraphSimilarity.java 文件中定义的函数的详细解析。这个类主要用于计算两个子图之间的相似性，如计算敏感函数集合的交集中的元素节点在两个图中的相似性等。
+*****SubGraphSimilarity类求得paper公式（8）得到的similarity of the two subgraphs in family f
+
+
+
+DiffFalSiggraph.java计算不同家族之间显著性子图的相似性，对于每一个家族计算其分别与其它家族显著性子图的相似性，并将结果存储在其Im--0.5/familyDiff中
+对于每个family（for循环）,首先调用sigsubgraphInOneFal类的srcFal，输入为一个家族显著性子图分析结果的文件夹，例如ADRD/FamilyInfo/Im--0.5/，首先init Family name, 然后分析Log文件日志，将每一个显著性子图以及其支持度存储到 siggraphNumMap中，init siggraphNumMap.put(communitySubGraph, sigNum)根据DroidKungFu1/FamilyInfo/Im--0.9/log.txt中的Cluster 1 :  #0.016--0.113--73.gexf#32
+然后遍历family列表，对于不等于srcFal的dstFal,调用sigsubgraphFalSimilarity类：
+（输入为sigsubgraphInOneFal 类的两个对象，遍历第一个家族的所有显著性子图，计算其
+ *       与第二个家族的所有显著性子图的相似性，如果相似性大于阈值，则simGraphNum++
+ *       由于在计算相似性的时候需要输入一个家族的分值列表，因此会计算两次，分别将第一个家族
+ *       和第二个家族的分值列表进行输入，并将结果存储到log中。）
+ 这个sigsubgraphFalSimilarity主要是进行calculateSim()运算，
+ 然后调用sigsubgraphFalSimilarity计算srcFal和dstFal的相似度
+*****是src family1的Clusters与dst family2的Clusters Map，二重循环分别进行对比,将每个Cluster图转化成MethodGraph,然后调用SubGraphSimilarity（src,dst）进行求解，得到paper公式（8）中的sim.
+
+
+
+
+
+
+第六步 计算候选家族（不需要）
+在跨家族是计算ssg与候选家族ssg之间的similarity
+If the similarity between SSGs exceeds the threshold3 , the candidate SSG is added to the cluster. 
+If multiple clusters meet the condition for SSG addition, we select the cluster with the highest average similarity.
+对于生成的top k.csv
+行数=家族内apk的数量
+第1列是家族名称
+第2~k+1列是family中apk与候选家族相同的sensitive nodes的权重和
+
+
+1.删除敏感系数小于阈值的子图这一步要不要做，即minTotalGraphScoreRatio变不变？
+
+2.为什么要计算候选家族？CalculateAllFamilyCandicates.java   //计算每一个家族成员实例的候选家族，并写入FamilyInfo文件夹中的CandicateFamilies文件夹中，命名方式为top=k.csv, 其中k为候选家族的数量
+对于每个family，调用FamilyCandicateStatistic
+对一个family中的每一个apk,调用APKCandiFal,即每一个apk都有一个候选家族list。 
+在APKCandiFal中首先获取这个apk的family string,再读simScore，然后保存到simFamilyScoreMap.put(familyName, d)。然后经过排序得到candicateFamilyList
+得到每个家族名称和所有节点权重和的map(并且经过了排序)   APKCandiFal.candicateFamilyList
+
+
+
+
+
+3.SensitiveMethod in Source and Sink存在问题？
+
+
+
+
+
+
+
+Q： GetFamilyClusterResult.java 是给每一个家族内部生成子图聚类结果，对于不同家族的samples需要修改代码
+
+ support:0.1-0.9
+ 以DroidKungFu1为例，Im--0.1/
+ APK :0 --- 25
+APK :1 --- 52
+APK :2 --- 142
+APK :3 --- 167
+APK :4 --- 203
+APK :5 --- 240
+APK :6 --- 267
+APK :7 --- 295
+APK :8 --- 374
+APK :9 --- 411
+APK :10 --- 448
+APK :11 --- 541
+APK :12 --- 559
+APK :13 --- 584
+APK :14 --- 622
+APK :15 --- 649
+APK :16 --- 675
+APK :17 --- 693
+APK :18 --- 726
+APK :19 --- 752
+APK :20 --- 770
+APK :21 --- 797
+APK :22 --- 815
+APK :23 --- 842
+APK :24 --- 879
+APK :25 --- 906
+APK :26 --- 924
+APK :27 --- 961
+APK :28 --- 988   //subgraphSize += subGraphSet.getSize();  System.out.println("APK :"+i+" --- "+subgraphSize);
+APK :29 --- 1002
+Finish getting graphList: 96ms
+Source: 1002    //System.out.println("Source: "+graphList.size());
+Reduced :1002
+UpQuartValue: 0.004
+Finish reducing graphList: 0ms
+Finish analyzing clsuters: 350ms
+   using time: 351
+   好像没什么变化
+
+   对于不同的support
+   	public void iniValue(){
+		this.minTotalGraphScore=0.0D;
+		this.minAvgGraphScore=0.0D;
+	}
+    upQuartValue =score[index];
+    ConstantValue.getVar().minTotalGraphScore=upQuartValue;

@@ -1,0 +1,17 @@
+INTERNET
+PackageManager.checkPermission
+ContentResolver.openAssetFileDescriptor
+NotificationManager.cancel
+NotificationManager.notify
+TelephonyManager.getNetworkCountryIso
+TelephonyManager.getNetworkOperator
+TelephonyManager.getNetworkOperatorName
+TelephonyManager.getDeviceId
+TelephonyManager.getSimState
+LocationManager.getLastKnownLocation
+URL.openConnection
+URLConnection.setConnectTimeout
+URLConnection.connect
+HttpURLConnection.getResponseCode
+HttpURLConnection.disconnect
+PowerManager.newWakeLock

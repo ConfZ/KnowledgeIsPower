@@ -1,0 +1,16 @@
+INTERNET
+ACCESS_NETWORK_STATE
+READ_PHONE_STATE
+URL.openConnection
+URLConnection.setConnectTimeout
+URLConnection.connect
+URLConnection.getContent
+NotificationManager.notify
+NotificationManager.cancel
+Runtime.exec
+PackageManager.checkPermission
+TelephonyManager.getDeviceId
+TelephonyManager.getNetworkOperatorName
+TelephonyManager.getNetworkOperator
+TelephonyManager.getNetworkType
+WifiManager.getConnectionInfo

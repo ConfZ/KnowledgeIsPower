@@ -1,0 +1,11 @@
+INTERNET
+ACCESS_NETWORK_STATE
+WRITE_EXTERNAL_STORAGE
+Runtime.maxMemory
+WifiManager.getConnectionInfo
+URL.openConnection
+HttpURLConnection.disconnect
+TelephonyManager.getDeviceId
+NotificationManager.notify
+NotificationManager.cancel
+ContentResolver.query

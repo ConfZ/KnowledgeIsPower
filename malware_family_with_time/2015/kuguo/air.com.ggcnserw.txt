@@ -1,0 +1,14 @@
+INTERNET
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+PowerManager.newWakeLock
+ContentResolver.query
+ContentResolver.delete
+ContentResolver.openAssetFileDescriptor
+LocationManager.getLastKnownLocation
+LocationManager.requestLocationUpdates
+WifiManager.getConnectionInfo
+WifiManager.getDhcpInfo
+TelephonyManager.getCallState

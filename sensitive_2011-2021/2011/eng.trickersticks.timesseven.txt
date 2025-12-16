@@ -1,0 +1,16 @@
+READ_SMS
+SEND_SMS
+READ_CONTACTS
+WRITE_EXTERNAL_STORAGE
+WRITE_SMS
+ACCESS_COARSE_LOCATION
+INTERNET
+ACCESS_FINE_LOCATION
+WAKE_LOCK
+READ_PHONE_STATE
+ContentResolver.query
+SmsManager.getDefault
+SmsManager.divideMessage
+SmsManager.sendMultipartTextMessage
+PowerManager.newWakeLock
+TelephonyManager.getDeviceId

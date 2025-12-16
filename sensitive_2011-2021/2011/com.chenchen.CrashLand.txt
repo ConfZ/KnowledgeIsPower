@@ -1,0 +1,17 @@
+VIBRATE
+ACCESS_NETWORK_STATE
+WRITE_EXTERNAL_STORAGE
+GET_TASKS
+INTERNET
+WAKE_LOCK
+READ_PHONE_STATE
+PowerManager.newWakeLock
+TelephonyManager.getSubscriberId
+TelephonyManager.getDeviceId
+URL.openConnection
+URLConnection.setConnectTimeout
+URLConnection.getContent
+NotificationManager.notify
+NotificationManager.cancel
+LocationManager.requestLocationUpdates
+LocationManager.getLastKnownLocation

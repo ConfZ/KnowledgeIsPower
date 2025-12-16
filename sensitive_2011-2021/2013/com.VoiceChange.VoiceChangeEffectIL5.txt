@@ -1,0 +1,3 @@
+CALL_PHONE
+READ_CONTACTS
+ContentResolver.query

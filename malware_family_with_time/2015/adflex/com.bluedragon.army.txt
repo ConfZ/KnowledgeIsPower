@@ -1,0 +1,9 @@
+INTERNET
+DISABLE_KEYGUARD
+HttpURLConnection.disconnect
+URLConnection.connect
+HttpURLConnection.getResponseCode
+URL.openConnection
+TelephonyManager.getDeviceId
+TelephonyManager.getNetworkOperatorName
+TelephonyManager.getNetworkOperator

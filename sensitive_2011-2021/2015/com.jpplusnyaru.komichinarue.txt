@@ -1,0 +1,16 @@
+INTERNET
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+KILL_BACKGROUND_PROCESSES
+ACCESS_NETWORK_STATE
+GET_TASKS
+ContentResolver.query
+HttpURLConnection.disconnect
+URLConnection.setConnectTimeout
+URL.openConnection
+URLConnection.connect
+HttpURLConnection.getResponseCode
+ActivityManager.killBackgroundProcesses
+URLConnection.setReadTimeout
+HttpURLConnection.getResponseMessage

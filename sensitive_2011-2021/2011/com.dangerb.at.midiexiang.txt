@@ -1,0 +1,15 @@
+ACCESS_NETWORK_STATE
+WRITE_EXTERNAL_STORAGE
+CALL_PHONE
+INTERNET
+READ_PHONE_STATE
+URLConnection.connect
+TelephonyManager.getDeviceId
+TelephonyManager.getCellLocation
+LocationManager.requestLocationUpdates
+PackageManager.checkPermission
+URL.openConnection
+URLConnection.setConnectTimeout
+URLConnection.setReadTimeout
+HttpURLConnection.getResponseCode
+HttpURLConnection.disconnect

@@ -1,0 +1,4 @@
+SEND_SMS
+SmsManager.getDefault
+SmsManager.sendTextMessage
+TelephonyManager.getNetworkOperator

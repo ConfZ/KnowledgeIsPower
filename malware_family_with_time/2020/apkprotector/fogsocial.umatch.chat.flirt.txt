@@ -1,0 +1,10 @@
+WAKE_LOCK
+ACCESS_FINE_LOCATION
+INTERNET
+WRITE_EXTERNAL_STORAGE
+READ_EXTERNAL_STORAGE
+NotificationManager.notify
+ActivityManager.getRunningAppProcesses
+LocationManager.getLastKnownLocation
+ContentResolver.query
+PackageManager.checkPermission

@@ -1,0 +1,11 @@
+SEND_SMS
+RECEIVE_SMS
+INTERNET
+ACCESS_FINE_LOCATION
+LocationManager.requestLocationUpdates
+LocationManager.getLastKnownLocation
+SmsManager.getDefault
+SmsManager.divideMessage
+SmsManager.sendTextMessage
+URL.openConnection
+HttpURLConnection.getResponseCode

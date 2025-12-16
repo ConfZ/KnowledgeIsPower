@@ -1,0 +1,17 @@
+INTERNET
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+WifiManager.isWifiEnabled
+WifiManager.getConnectionInfo
+TelephonyManager.getSimOperator
+TelephonyManager.getNetworkType
+URL.openConnection
+URLConnection.getContent
+TelephonyManager.getDeviceId
+TelephonyManager.getSubscriberId
+ContentResolver.registerContentObserver
+URLConnection.connect
+HttpURLConnection.getResponseCode
+URL.openStream

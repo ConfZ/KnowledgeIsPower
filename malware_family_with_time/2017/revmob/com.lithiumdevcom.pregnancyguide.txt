@@ -1,0 +1,17 @@
+WRITE_EXTERNAL_STORAGE
+ACCESS_FINE_LOCATION
+INTERNET
+PowerManager.newWakeLock
+URL.openStream
+LocationManager.getLastKnownLocation
+URL.openConnection
+URLConnection.connect
+NotificationManager.notify
+ActivityManager.getRunningAppProcesses
+URLConnection.addRequestProperty
+HttpURLConnection.getResponseCode
+BluetoothAdapter.cancelDiscovery
+URLConnection.setConnectTimeout
+URLConnection.setReadTimeout
+URLConnection.getContent
+ContentResolver.query

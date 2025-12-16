@@ -1,0 +1,13 @@
+INTERNET
+VIBRATE
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+WifiManager.getConnectionInfo
+WifiManager.getWifiState
+TelephonyManager.getDeviceId
+URL.openStream
+Runtime.exec
+URL.openConnection
+URLConnection.connect

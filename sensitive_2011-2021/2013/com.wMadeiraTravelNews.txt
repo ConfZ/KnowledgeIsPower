@@ -1,0 +1,16 @@
+INTERNET
+ACCESS_NETWORK_STATE
+URL.openConnection
+HttpURLConnection.disconnect
+HttpURLConnection.getResponseCode
+URLConnection.connect
+ContentResolver.query
+TelephonyManager.getNetworkOperator
+URLConnection.addRequestProperty
+PackageManager.checkPermission
+TelephonyManager.getCallState
+NotificationManager.notify
+TelephonyManager.getDeviceId
+DownloadManager.enqueue
+LocationManager.getLastKnownLocation
+URL.openStream

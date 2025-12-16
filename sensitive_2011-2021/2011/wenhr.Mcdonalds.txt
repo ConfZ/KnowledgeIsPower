@@ -1,0 +1,17 @@
+ACCESS_NETWORK_STATE
+READ_LOGS
+WRITE_EXTERNAL_STORAGE
+INTERNET
+WifiManager.getConnectionInfo
+PackageManager.checkPermission
+Runtime.exec
+TelephonyManager.getDeviceId
+TelephonyManager.getNetworkOperator
+TelephonyManager.getNetworkOperatorName
+NotificationManager.cancel
+NotificationManager.notify
+URL.openConnection
+URLConnection.setConnectTimeout
+URLConnection.connect
+URLConnection.getContent
+LocationManager.getLastKnownLocation

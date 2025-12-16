@@ -1,0 +1,7 @@
+URL.openConnection
+HttpURLConnection.disconnect
+HttpURLConnection.getContentEncoding
+URLConnection.getContent
+URLConnection.getURL
+HttpURLConnection.getResponseCode
+URLConnection.getContentType

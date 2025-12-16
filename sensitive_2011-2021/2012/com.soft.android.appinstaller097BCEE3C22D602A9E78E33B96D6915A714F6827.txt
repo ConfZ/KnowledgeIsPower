@@ -1,0 +1,9 @@
+INTERNET
+RECEIVE_SMS
+SEND_SMS
+READ_PHONE_STATE
+TelephonyManager.getSimOperator
+TelephonyManager.getSimCountryIso
+TelephonyManager.getSimOperatorName
+SmsManager.getDefault
+SmsManager.sendTextMessage

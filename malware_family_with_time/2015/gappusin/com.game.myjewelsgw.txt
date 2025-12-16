@@ -1,0 +1,17 @@
+INTERNET
+VIBRATE
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+ACCESS_COARSE_LOCATION
+ACCESS_NETWORK_STATE
+GET_TASKS
+URLConnection.connect
+URL.openConnection
+PackageManager.checkPermission
+TelephonyManager.getNetworkType
+LocationManager.getLastKnownLocation
+LocationManager.requestLocationUpdates
+WifiManager.getConnectionInfo
+TelephonyManager.getDeviceId
+TelephonyManager.getSubscriberId

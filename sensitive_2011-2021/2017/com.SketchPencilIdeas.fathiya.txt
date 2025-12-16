@@ -1,0 +1,13 @@
+ACCESS_NETWORK_STATE
+INTERNET
+PowerManager.isScreenOn
+HttpURLConnection.disconnect
+URL.openConnection
+HttpURLConnection.getResponseCode
+TelephonyManager.getNetworkType
+TelephonyManager.getPhoneType
+TelephonyManager.getNetworkOperator
+URLConnection.setReadTimeout
+URLConnection.setConnectTimeout
+PackageManager.checkPermission
+URLConnection.connect

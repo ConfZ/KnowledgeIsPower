@@ -1,0 +1,7 @@
+BROADCAST_STICKY
+INTERNET
+READ_PHONE_STATE
+NotificationManager.cancel
+NotificationManager.notify
+Runtime.exec
+TelephonyManager.getDeviceId

@@ -1,0 +1,13 @@
+INTERNET
+ACCESS_NETWORK_STATE
+URL.openConnection
+HttpURLConnection.disconnect
+URLConnection.connect
+HttpURLConnection.getResponseCode
+ContentResolver.query
+TelephonyManager.getNetworkOperator
+URLConnection.addRequestProperty
+PackageManager.checkPermission
+LocationManager.getLastKnownLocation
+NotificationManager.notify
+TelephonyManager.getDeviceId

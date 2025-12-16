@@ -1,0 +1,6 @@
+INTERNET
+ACCESS_NETWORK_STATE
+URL.openConnection
+HttpURLConnection.getResponseCode
+LocationManager.getLastKnownLocation
+NotificationManager.notify

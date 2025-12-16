@@ -1,0 +1,14 @@
+VIBRATE
+INTERNET
+READ_PHONE_STATE
+TelephonyManager.getDeviceId
+TelephonyManager.getSimSerialNumber
+URL.openConnection
+URLConnection.connect
+URLConnection.getContent
+URLConnection.setConnectTimeout
+URLConnection.setReadTimeout
+HttpURLConnection.getResponseCode
+URLConnection.getURL
+HttpURLConnection.disconnect
+LocationManager.requestLocationUpdates

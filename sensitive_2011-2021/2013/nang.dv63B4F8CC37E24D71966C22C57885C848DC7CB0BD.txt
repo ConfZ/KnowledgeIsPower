@@ -1,0 +1,3 @@
+SEND_SMS
+SmsManager.sendTextMessage
+SmsManager.getDefault

@@ -1,0 +1,8 @@
+INTERNET
+WRITE_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+URLConnection.setConnectTimeout
+HttpURLConnection.disconnect
+URLConnection.setReadTimeout
+URL.openConnection
+Runtime.exec

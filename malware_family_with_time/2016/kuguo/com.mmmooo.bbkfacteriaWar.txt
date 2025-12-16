@@ -1,0 +1,9 @@
+INTERNET
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+URLConnection.connect
+URL.openConnection
+URLConnection.setConnectTimeout
+URLConnection.addRequestProperty

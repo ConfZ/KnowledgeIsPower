@@ -1,0 +1,17 @@
+INTERNET
+SEND_SMS
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+MOUNT_UNMOUNT_FILESYSTEMS
+ACCESS_NETWORK_STATE
+TelephonyManager.getSimOperator
+TelephonyManager.getDeviceId
+WifiManager.getConnectionInfo
+URLConnection.setConnectTimeout
+URLConnection.setReadTimeout
+URL.openConnection
+SmsManager.sendTextMessage
+SmsManager.getDefault
+SmsManager.divideMessage
+TelephonyManager.getSubscriberId

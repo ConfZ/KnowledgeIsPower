@@ -1,0 +1,5 @@
+SEND_SMS
+RECEIVE_SMS
+READ_PHONE_STATE
+SmsManager.getDefault
+SmsManager.sendTextMessage

@@ -1,0 +1,16 @@
+WRITE_SETTINGS
+INTERNET
+READ_PHONE_STATE
+ContentResolver.query
+ContentResolver.update
+URL.openConnection
+URLConnection.connect
+URLConnection.getContent
+URLConnection.setConnectTimeout
+URLConnection.setReadTimeout
+HttpURLConnection.getResponseCode
+URLConnection.getURL
+HttpURLConnection.disconnect
+LocationManager.requestLocationUpdates
+TelephonyManager.getSimSerialNumber
+TelephonyManager.getDeviceId

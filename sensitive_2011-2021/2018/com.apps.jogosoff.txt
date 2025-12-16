@@ -1,0 +1,16 @@
+WAKE_LOCK
+ACCESS_NETWORK_STATE
+INTERNET
+PowerManager.newWakeLock
+DownloadManager.enqueue
+NotificationManager.notify
+URL.openConnection
+URLConnection.connect
+HttpURLConnection.getResponseCode
+HttpURLConnection.disconnect
+ContentResolver.query
+URLConnection.addRequestProperty
+URLConnection.setReadTimeout
+URLConnection.setConnectTimeout
+PackageManager.checkPermission
+ActivityManager.getRunningAppProcesses

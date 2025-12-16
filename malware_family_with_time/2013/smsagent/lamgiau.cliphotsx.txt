@@ -1,0 +1,14 @@
+INTERNET
+RECEIVE_SMS
+SEND_SMS
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+MOUNT_UNMOUNT_FILESYSTEMS
+READ_EXTERNAL_STORAGE
+HttpURLConnection.disconnect
+URLConnection.getContent
+HttpURLConnection.getResponseCode
+URLConnection.setConnectTimeout
+URL.openConnection
+SmsManager.sendTextMessage
+SmsManager.getDefault

@@ -1,0 +1,11 @@
+INTERNET
+ACCESS_FINE_LOCATION
+LocationManager.requestLocationUpdates
+URL.openConnection
+HttpURLConnection.disconnect
+URLConnection.setConnectTimeout
+URLConnection.setReadTimeout
+URLConnection.addRequestProperty
+HttpURLConnection.getResponseCode
+URLConnection.getURL
+URLConnection.connect

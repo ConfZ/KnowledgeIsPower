@@ -1,0 +1,13 @@
+INTERNET
+ACCESS_NETWORK_STATE
+READ_PHONE_STATE
+URL.openConnection
+URLConnection.setConnectTimeout
+URLConnection.setReadTimeout
+URLConnection.getContent
+HttpURLConnection.disconnect
+URLConnection.connect
+HttpURLConnection.getResponseCode
+URLConnection.getURL
+TelephonyManager.getSimSerialNumber
+TelephonyManager.getDeviceId

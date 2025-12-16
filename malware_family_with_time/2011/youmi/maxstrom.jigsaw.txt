@@ -1,0 +1,14 @@
+ACCESS_NETWORK_STATE
+CAMERA
+WRITE_EXTERNAL_STORAGE
+INTERNET
+ACCESS_FINE_LOCATION
+READ_PHONE_STATE
+URL.openConnection
+URLConnection.connect
+TelephonyManager.getSubscriberId
+TelephonyManager.getDeviceId
+TelephonyManager.getNetworkOperatorName
+TelephonyManager.getNetworkOperator
+TelephonyManager.getSimSerialNumber
+LocationManager.getLastKnownLocation

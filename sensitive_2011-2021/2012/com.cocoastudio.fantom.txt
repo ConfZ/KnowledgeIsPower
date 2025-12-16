@@ -1,0 +1,11 @@
+INTERNET
+VIBRATE
+SEND_SMS
+ACCESS_WIFI_STATE
+WRITE_EXTERNAL_STORAGE
+CALL_PHONE
+ACCESS_NETWORK_STATE
+URL.openConnection
+NotificationManager.cancel
+PowerManager.isScreenOn
+NotificationManager.notify

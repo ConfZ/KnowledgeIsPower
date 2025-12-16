@@ -1,0 +1,16 @@
+INTERNET
+VIBRATE
+ACCESS_WIFI_STATE
+ACCESS_FINE_LOCATION
+BLUETOOTH
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+GET_TASKS
+BluetoothAdapter.cancelDiscovery
+BluetoothAdapter.getBondedDevices
+WifiManager.getConnectionInfo
+NotificationManager.notify
+NotificationManager.cancel
+BluetoothAdapter.getRemoteDevice
+BluetoothSocket.connect

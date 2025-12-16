@@ -1,0 +1,16 @@
+RECORD_AUDIO
+READ_CONTACTS
+RECEIVE_BOOT_COMPLETED
+WRITE_EXTERNAL_STORAGE
+INTERNET
+READ_PHONE_STATE
+TelephonyManager.getSimSerialNumber
+TelephonyManager.getDeviceId
+URL.openConnection
+URLConnection.setConnectTimeout
+URLConnection.setReadTimeout
+URLConnection.getContent
+HttpURLConnection.disconnect
+URLConnection.connect
+HttpURLConnection.getResponseCode
+URLConnection.getURL

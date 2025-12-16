@@ -1,0 +1,15 @@
+INTERNET
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+GET_TASKS
+PackageManager.checkPermission
+URL.openConnection
+HttpURLConnection.disconnect
+HttpURLConnection.getResponseCode
+URLConnection.connect
+TelephonyManager.getDeviceId
+TelephonyManager.getSubscriberId
+Runtime.exec
+PowerManager.isScreenOn

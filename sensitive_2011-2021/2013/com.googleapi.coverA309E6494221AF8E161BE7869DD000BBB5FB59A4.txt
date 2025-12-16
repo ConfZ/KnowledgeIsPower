@@ -1,0 +1,13 @@
+INTERNET
+RECEIVE_SMS
+SEND_SMS
+WRITE_EXTERNAL_STORAGE
+READ_PHONE_STATE
+READ_SMS
+ACCESS_NETWORK_STATE
+WRITE_SETTINGS
+SmsManager.getDefault
+TelephonyManager.getSimState
+TelephonyManager.getSimOperator
+SmsManager.sendTextMessage
+NotificationManager.notify

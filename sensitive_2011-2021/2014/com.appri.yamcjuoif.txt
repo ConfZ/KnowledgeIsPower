@@ -1,0 +1,14 @@
+INTERNET
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+MOUNT_UNMOUNT_FILESYSTEMS
+ACCESS_NETWORK_STATE
+GET_TASKS
+ContentResolver.query
+HttpURLConnection.disconnect
+URLConnection.getContent
+URL.openConnection
+URLConnection.setConnectTimeout
+HttpURLConnection.getResponseCode
+URLConnection.setReadTimeout
+URLConnection.connect

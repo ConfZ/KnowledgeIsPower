@@ -1,0 +1,5 @@
+INTERNET
+VIBRATE
+NotificationManager.notify
+NotificationManager.cancel
+ContentResolver.query

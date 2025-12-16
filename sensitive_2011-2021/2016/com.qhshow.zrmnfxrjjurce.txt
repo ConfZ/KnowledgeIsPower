@@ -1,0 +1,17 @@
+VIBRATE
+INTERNET
+SEND_SMS
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+WAKE_LOCK
+READ_LOGS
+MOUNT_UNMOUNT_FILESYSTEMS
+ACCESS_NETWORK_STATE
+GET_TASKS
+PowerManager.newWakeLock
+URL.openConnection
+HttpURLConnection.getResponseCode
+URLConnection.getContent
+HttpURLConnection.disconnect
+URLConnection.connect

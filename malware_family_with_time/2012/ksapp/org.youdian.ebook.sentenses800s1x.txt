@@ -1,0 +1,15 @@
+INTERNET
+ACCESS_NETWORK_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+URLConnection.connect
+HttpURLConnection.disconnect
+URL.openConnection
+URLConnection.getContent
+TelephonyManager.getDeviceId
+HttpURLConnection.getResponseCode
+TelephonyManager.getSubscriberId
+TelephonyManager.getSimSerialNumber
+URLConnection.setConnectTimeout
+NotificationManager.cancel
+NotificationManager.notify

@@ -1,0 +1,16 @@
+INTERNET
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+ACCESS_COARSE_LOCATION
+ACCESS_NETWORK_STATE
+GET_TASKS
+ContentResolver.query
+PowerManager.newWakeLock
+Runtime.maxMemory
+URL.openConnection
+URLConnection.setReadTimeout
+URLConnection.setConnectTimeout
+HttpURLConnection.getResponseCode
+URLConnection.getContent
+URL.openStream

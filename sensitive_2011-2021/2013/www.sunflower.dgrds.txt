@@ -1,0 +1,16 @@
+INTERNET
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+MOUNT_UNMOUNT_FILESYSTEMS
+ACCESS_NETWORK_STATE
+GET_TASKS
+RECEIVE_BOOT_COMPLETED
+NotificationManager.cancel
+TelephonyManager.getSubscriberId
+TelephonyManager.getDeviceId
+URLConnection.getContent
+URLConnection.connect
+URL.openConnection
+URLConnection.setConnectTimeout
+URL.openStream

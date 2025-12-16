@@ -1,0 +1,5 @@
+VIBRATE
+WAKE_LOCK
+ActivityManager.getRunningAppProcesses
+URL.openConnection
+URLConnection.connect

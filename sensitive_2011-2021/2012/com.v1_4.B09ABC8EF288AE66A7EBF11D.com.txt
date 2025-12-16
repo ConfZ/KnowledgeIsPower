@@ -1,0 +1,17 @@
+INTERNET
+ACCESS_NETWORK_STATE
+READ_PHONE_STATE
+ACCESS_FINE_LOCATION
+URL.openConnection
+LocationManager.getLastKnownLocation
+LocationManager.requestLocationUpdates
+URLConnection.getContent
+URLConnection.getContentType
+TelephonyManager.getSimSerialNumber
+TelephonyManager.getDeviceSoftwareVersion
+TelephonyManager.getDeviceId
+URLConnection.connect
+HttpURLConnection.getResponseCode
+URLConnection.setReadTimeout
+HttpURLConnection.getResponseMessage
+URLConnection.getURL

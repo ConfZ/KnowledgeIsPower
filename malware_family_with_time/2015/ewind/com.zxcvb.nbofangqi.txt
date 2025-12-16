@@ -1,0 +1,11 @@
+INTERNET
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+WAKE_LOCK
+READ_LOGS
+ACCESS_NETWORK_STATE
+GET_TASKS
+ContentResolver.query
+ContentResolver.openAssetFileDescriptor
+PowerManager.newWakeLock

@@ -1,0 +1,14 @@
+INTERNET
+RECEIVE_SMS
+SEND_SMS
+VIBRATE
+DISABLE_KEYGUARD
+READ_PHONE_STATE
+HttpURLConnection.disconnect
+URLConnection.connect
+HttpURLConnection.getResponseCode
+URL.openConnection
+SmsManager.getDefault
+SmsManager.sendTextMessage
+TelephonyManager.getSimState
+URLConnection.getContent

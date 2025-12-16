@@ -1,0 +1,7 @@
+WRITE_EXTERNAL_STORAGE
+READ_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+INTERNET
+ActivityManager.getRunningAppProcesses
+Runtime.exec
+TelephonyManager.getDeviceId

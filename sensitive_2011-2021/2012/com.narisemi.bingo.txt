@@ -1,0 +1,10 @@
+ContentResolver.delete
+ContentResolver.query
+URL.openStream
+LocationManager.requestLocationUpdates
+HttpURLConnection.getResponseCode
+HttpURLConnection.disconnect
+URL.openConnection
+URLConnection.connect
+ContentResolver.getType
+LocationManager.getLastKnownLocation

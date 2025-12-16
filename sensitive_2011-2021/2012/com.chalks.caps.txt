@@ -1,0 +1,17 @@
+INTERNET
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+WAKE_LOCK
+ACCESS_NETWORK_STATE
+HttpURLConnection.disconnect
+HttpURLConnection.getResponseCode
+URL.openConnection
+URLConnection.connect
+PowerManager.newWakeLock
+PackageManager.checkPermission
+TelephonyManager.getSubscriberId
+NotificationManager.cancel
+NotificationManager.notify
+TelephonyManager.getDeviceId
+LocationManager.requestLocationUpdates
+LocationManager.getLastKnownLocation

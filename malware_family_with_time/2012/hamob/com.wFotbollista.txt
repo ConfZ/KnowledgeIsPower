@@ -1,0 +1,15 @@
+INTERNET
+ACCESS_FINE_LOCATION
+ACCESS_COARSE_LOCATION
+ACCESS_NETWORK_STATE
+URL.openConnection
+HttpURLConnection.disconnect
+HttpURLConnection.getResponseCode
+URLConnection.connect
+ContentResolver.query
+TelephonyManager.getNetworkOperator
+URLConnection.addRequestProperty
+PackageManager.checkPermission
+LocationManager.getLastKnownLocation
+NotificationManager.notify
+TelephonyManager.getDeviceId

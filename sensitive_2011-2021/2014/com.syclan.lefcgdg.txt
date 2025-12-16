@@ -1,0 +1,9 @@
+SEND_SMS
+READ_PHONE_STATE
+URL.openConnection
+HttpURLConnection.disconnect
+HttpURLConnection.getResponseCode
+SmsManager.sendTextMessage
+SmsManager.getDefault
+TelephonyManager.getSubscriberId
+TelephonyManager.getDeviceId

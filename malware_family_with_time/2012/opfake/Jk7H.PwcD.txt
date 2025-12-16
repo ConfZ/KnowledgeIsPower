@@ -1,0 +1,5 @@
+INTERNET
+ACCESS_NETWORK_STATE
+SEND_SMS
+READ_PHONE_STATE
+TelephonyManager.getNetworkOperator

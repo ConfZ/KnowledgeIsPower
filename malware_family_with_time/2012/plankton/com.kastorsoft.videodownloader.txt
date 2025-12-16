@@ -1,0 +1,13 @@
+INTERNET
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+ContentResolver.query
+ContentResolver.delete
+TelephonyManager.getDeviceId
+WifiManager.getConnectionInfo
+HttpURLConnection.disconnect
+URL.openConnection
+URLConnection.connect
+URLConnection.setConnectTimeout
+URLConnection.getContent

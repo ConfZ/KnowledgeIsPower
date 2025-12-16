@@ -1,0 +1,15 @@
+ACCESS_WIFI_STATE
+MOUNT_UNMOUNT_FILESYSTEMS
+READ_PHONE_STATE
+INTERNET
+ACCESS_NETWORK_STATE
+WRITE_EXTERNAL_STORAGE
+SEND_SMS
+Runtime.exec
+HttpURLConnection.getResponseCode
+URLConnection.getContent
+URLConnection.addRequestProperty
+URLConnection.getContentType
+URL.openConnection
+HttpURLConnection.getResponseMessage
+HttpURLConnection.disconnect

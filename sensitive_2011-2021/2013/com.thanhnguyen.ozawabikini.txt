@@ -1,0 +1,16 @@
+INTERNET
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+ACCESS_NETWORK_STATE
+GET_TASKS
+HttpURLConnection.disconnect
+HttpURLConnection.getResponseCode
+URL.openConnection
+URLConnection.addRequestProperty
+URLConnection.setConnectTimeout
+URLConnection.setReadTimeout
+TelephonyManager.getDeviceId
+WifiManager.getConnectionInfo
+TelephonyManager.getSimOperator
+URLConnection.connect
+ContentResolver.query

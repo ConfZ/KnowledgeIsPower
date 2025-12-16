@@ -1,0 +1,15 @@
+ACCESS_WIFI_STATE
+WAKE_LOCK
+INTERNET
+ACCESS_NETWORK_STATE
+WRITE_EXTERNAL_STORAGE
+READ_EXTERNAL_STORAGE
+NotificationManager.notify
+ActivityManager.getRunningAppProcesses
+PackageManager.checkPermission
+ActivityManager.isLowRamDevice
+PowerManager.newWakeLock
+NotificationManager.cancel
+ContentResolver.query
+LocationManager.getLastKnownLocation
+URL.openStream

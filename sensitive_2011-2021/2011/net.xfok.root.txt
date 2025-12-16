@@ -1,0 +1,17 @@
+MOUNT_UNMOUNT_FILESYSTEMS
+ACCESS_NETWORK_STATE
+WRITE_EXTERNAL_STORAGE
+INTERNET
+READ_PHONE_STATE
+URL.openConnection
+URL.openStream
+URLConnection.setConnectTimeout
+URLConnection.setReadTimeout
+URLConnection.connect
+URLConnection.getContent
+HttpURLConnection.disconnect
+HttpURLConnection.getResponseCode
+URLConnection.getURL
+TelephonyManager.getSimSerialNumber
+TelephonyManager.getDeviceId
+Runtime.exec

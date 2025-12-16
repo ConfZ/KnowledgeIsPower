@@ -1,0 +1,16 @@
+SEND_SMS
+ACCESS_NETWORK_STATE
+WRITE_EXTERNAL_STORAGE
+INTERNET
+READ_PHONE_STATE
+Runtime.exec
+URL.openConnection
+URLConnection.setConnectTimeout
+URLConnection.setReadTimeout
+URLConnection.addRequestProperty
+URLConnection.connect
+HttpURLConnection.disconnect
+URLConnection.getContent
+SmsManager.getDefault
+SmsManager.sendTextMessage
+TelephonyManager.getSimSerialNumber

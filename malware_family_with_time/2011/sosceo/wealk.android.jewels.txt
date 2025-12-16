@@ -1,0 +1,15 @@
+INTERNET
+WAKE_LOCK
+TelephonyManager.getDeviceId
+TelephonyManager.getSimOperator
+TelephonyManager.getSubscriberId
+TelephonyManager.getCellLocation
+TelephonyManager.getCallState
+LocationManager.getLastKnownLocation
+LocationManager.requestLocationUpdates
+ContentResolver.query
+URL.openConnection
+URLConnection.connect
+URLConnection.getContent
+URLConnection.getContentType
+PowerManager.newWakeLock

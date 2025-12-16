@@ -1,0 +1,13 @@
+INTERNET
+ACCESS_WIFI_STATE
+WRITE_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+GET_TASKS
+LocationManager.getLastKnownLocation
+LocationManager.requestLocationUpdates
+URLConnection.getContent
+URL.openConnection
+TelephonyManager.getSubscriberId
+TelephonyManager.getDeviceId
+TelephonyManager.getSimSerialNumber
+TelephonyManager.getNetworkType

@@ -1,0 +1,12 @@
+ACCESS_WIFI_STATE
+ACCESS_NETWORK_STATE
+GET_TASKS
+INTERNET
+READ_PHONE_STATE
+ContentResolver.query
+TelephonyManager.getSimOperator
+PackageManager.checkPermission
+ContentResolver.delete
+WifiManager.getConnectionInfo
+TelephonyManager.getDeviceId
+PowerManager.newWakeLock

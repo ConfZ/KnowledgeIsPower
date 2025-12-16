@@ -1,0 +1,17 @@
+INTERNET
+DISABLE_KEYGUARD
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+GET_TASKS
+TelephonyManager.getDeviceId
+URL.openStream
+ActivityManager.getRunningAppProcesses
+WifiManager.getConnectionInfo
+TelephonyManager.getSubscriberId
+URLConnection.setConnectTimeout
+URLConnection.getContent
+URL.openConnection
+NotificationManager.cancel
+NotificationManager.notify

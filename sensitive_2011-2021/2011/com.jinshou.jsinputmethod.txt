@@ -1,0 +1,11 @@
+ACCESS_NETWORK_STATE
+VIBRATE
+READ_PHONE_STATE
+READ_CONTACTS
+INTERNET
+GET_TASKS
+ContentResolver.query
+URL.openConnection
+HttpURLConnection.getResponseCode
+HttpURLConnection.disconnect
+TelephonyManager.getDeviceId

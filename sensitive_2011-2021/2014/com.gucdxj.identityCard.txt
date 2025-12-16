@@ -1,0 +1,15 @@
+INTERNET
+ACCESS_WIFI_STATE
+CHANGE_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+READ_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+GET_TASKS
+URL.openConnection
+URLConnection.connect
+HttpURLConnection.disconnect
+HttpURLConnection.getResponseCode
+NotificationManager.notify
+URLConnection.getContent
+NotificationManager.cancel

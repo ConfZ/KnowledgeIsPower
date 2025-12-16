@@ -1,0 +1,17 @@
+SEND_SMS
+READ_CONTACTS
+CALL_PHONE
+ACCESS_COARSE_LOCATION
+INTERNET
+ACCESS_FINE_LOCATION
+READ_PHONE_STATE
+TelephonyManager.getDeviceId
+TelephonyManager.getSimOperator
+TelephonyManager.getCellLocation
+LocationManager.getLastKnownLocation
+LocationManager.requestLocationUpdates
+ContentResolver.query
+URL.openConnection
+URLConnection.connect
+URLConnection.getContent
+URLConnection.getContentType

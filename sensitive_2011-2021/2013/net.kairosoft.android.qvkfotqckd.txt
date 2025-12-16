@@ -1,0 +1,15 @@
+INTERNET
+ACCESS_WIFI_STATE
+ACCESS_FINE_LOCATION
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+WAKE_LOCK
+ACCESS_COARSE_LOCATION
+ACCESS_NETWORK_STATE
+URL.openConnection
+HttpURLConnection.getResponseCode
+TelephonyManager.getDeviceId
+URLConnection.setConnectTimeout
+URLConnection.connect
+URLConnection.getContent
+HttpURLConnection.disconnect

@@ -1,0 +1,15 @@
+VIBRATE
+INTERNET
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+WAKE_LOCK
+ACCESS_NETWORK_STATE
+GET_TASKS
+Runtime.exec
+PowerManager.newWakeLock
+NotificationManager.notify
+TelephonyManager.getDeviceId
+WifiManager.getConnectionInfo
+TelephonyManager.getSubscriberId
+NotificationManager.cancel

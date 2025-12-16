@@ -1,0 +1,16 @@
+INTERNET
+CHANGE_NETWORK_STATE
+ACCESS_WIFI_STATE
+CHANGE_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+RESTART_PACKAGES
+ACCESS_COARSE_LOCATION
+KILL_BACKGROUND_PROCESSES
+ACCESS_NETWORK_STATE
+GET_TASKS
+PackageManager.checkPermission
+TelephonyManager.getDeviceId
+WifiManager.getConnectionInfo
+TelephonyManager.getNetworkOperatorName
+TelephonyManager.getNetworkOperator

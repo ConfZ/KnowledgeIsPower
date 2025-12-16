@@ -1,0 +1,17 @@
+ACCESS_WIFI_STATE
+ACCESS_NETWORK_STATE
+WRITE_EXTERNAL_STORAGE
+INTERNET
+READ_PHONE_STATE
+URL.openConnection
+URLConnection.setConnectTimeout
+URLConnection.setReadTimeout
+URLConnection.connect
+URLConnection.getContent
+SmsManager.getDefault
+SmsManager.divideMessage
+SmsManager.sendMultipartTextMessage
+HttpURLConnection.getResponseCode
+TelephonyManager.getDeviceId
+TelephonyManager.getNetworkType
+WifiManager.getConnectionInfo

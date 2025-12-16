@@ -1,0 +1,16 @@
+READ_SMS
+SEND_SMS
+RECEIVE_SMS
+INSTALL_PACKAGES
+RESTART_PACKAGES
+WRITE_EXTERNAL_STORAGE
+INTERNET
+READ_PHONE_STATE
+URL.openConnection
+URLConnection.setReadTimeout
+URLConnection.setConnectTimeout
+HttpURLConnection.getResponseCode
+ActivityManager.restartPackage
+TelephonyManager.getSubscriberId
+SmsManager.sendTextMessage
+SmsManager.getDefault

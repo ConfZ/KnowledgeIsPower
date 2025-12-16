@@ -1,0 +1,16 @@
+INTERNET
+SET_WALLPAPER
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+GET_TASKS
+RECEIVE_BOOT_COMPLETED
+TelephonyManager.getSimCountryIso
+TelephonyManager.getPhoneType
+TelephonyManager.getNetworkCountryIso
+TelephonyManager.getNetworkType
+TelephonyManager.getSimSerialNumber
+TelephonyManager.getNetworkOperator
+TelephonyManager.getDeviceId
+TelephonyManager.getSubscriberId
+TelephonyManager.getSimState

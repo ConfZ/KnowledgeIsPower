@@ -1,0 +1,15 @@
+RESTART_PACKAGES
+INTERNET
+READ_PHONE_STATE
+ActivityManager.restartPackage
+Runtime.exec
+URL.openConnection
+URLConnection.setConnectTimeout
+URLConnection.setReadTimeout
+URLConnection.connect
+URLConnection.getContent
+HttpURLConnection.disconnect
+HttpURLConnection.getResponseCode
+URLConnection.getURL
+TelephonyManager.getSimSerialNumber
+TelephonyManager.getDeviceId

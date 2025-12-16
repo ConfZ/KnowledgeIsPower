@@ -1,0 +1,13 @@
+INTERNET
+RECEIVE_SMS
+SEND_SMS
+ACCESS_WIFI_STATE
+DISABLE_KEYGUARD
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+GET_TASKS
+TelephonyManager.getSubscriberId
+TelephonyManager.getDeviceId
+NotificationManager.notify
+TelephonyManager.getSimOperator

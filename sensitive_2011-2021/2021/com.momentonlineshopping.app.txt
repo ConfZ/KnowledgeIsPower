@@ -1,0 +1,5 @@
+INTERNET
+ACCESS_NETWORK_STATE
+ContentResolver.query
+LocationManager.getLastKnownLocation
+DownloadManager.enqueue

@@ -1,0 +1,17 @@
+INTERNET
+CHANGE_NETWORK_STATE
+ACCESS_WIFI_STATE
+CHANGE_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+WAKE_LOCK
+ACCESS_COARSE_LOCATION
+ACCESS_NETWORK_STATE
+GET_TASKS
+URL.openConnection
+URLConnection.connect
+URLConnection.setConnectTimeout
+URLConnection.setReadTimeout
+TelephonyManager.getNetworkOperator
+TelephonyManager.getDeviceId
+TelephonyManager.getSimOperator

@@ -1,0 +1,16 @@
+ACCESS_WIFI_STATE
+CALL_PHONE
+MOUNT_UNMOUNT_FILESYSTEMS
+READ_PHONE_STATE
+ACCESS_COARSE_LOCATION
+INTERNET
+ACCESS_FINE_LOCATION
+ACCESS_NETWORK_STATE
+WRITE_EXTERNAL_STORAGE
+Runtime.exec
+URL.openConnection
+HttpURLConnection.disconnect
+HttpURLConnection.getResponseCode
+URLConnection.setConnectTimeout
+URLConnection.setReadTimeout
+URLConnection.connect

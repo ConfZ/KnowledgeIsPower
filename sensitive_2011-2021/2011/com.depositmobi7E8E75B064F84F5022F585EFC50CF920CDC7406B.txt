@@ -1,0 +1,8 @@
+READ_SMS
+RECEIVE_WAP_PUSH
+SEND_SMS
+CALL_PHONE
+INTERNET
+SmsManager.getDefault
+SmsManager.sendTextMessage
+TelephonyManager.getNetworkOperator

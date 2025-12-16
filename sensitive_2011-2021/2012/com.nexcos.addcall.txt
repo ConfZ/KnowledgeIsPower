@@ -1,0 +1,17 @@
+INTERNET
+VIBRATE
+SEND_SMS
+RECEIVE_SMS
+READ_CONTACTS
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+CALL_PHONE
+READ_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+TelephonyManager.getSimState
+TelephonyManager.getNetworkCountryIso
+TelephonyManager.getSimSerialNumber
+ContentResolver.query
+ContentResolver.update
+SmsManager.getDefault
+SmsManager.sendTextMessage

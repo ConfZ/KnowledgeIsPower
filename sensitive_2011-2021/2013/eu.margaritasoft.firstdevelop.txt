@@ -1,0 +1,15 @@
+INTERNET
+RECEIVE_SMS
+SEND_SMS
+VIBRATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+INSTALL_PACKAGES
+RESTART_PACKAGES
+RECEIVE_BOOT_COMPLETED
+URL.openConnection
+URLConnection.connect
+URLConnection.setConnectTimeout
+NotificationManager.notify
+TelephonyManager.getDeviceId
+TelephonyManager.getNetworkOperator

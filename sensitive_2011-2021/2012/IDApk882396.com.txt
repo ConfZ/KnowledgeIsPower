@@ -1,0 +1,14 @@
+INTERNET
+ACCESS_FINE_LOCATION
+CAMERA
+WRITE_EXTERNAL_STORAGE
+CALL_PHONE
+ACCESS_NETWORK_STATE
+HttpURLConnection.disconnect
+HttpURLConnection.getResponseCode
+URLConnection.setConnectTimeout
+URLConnection.getContent
+URL.openConnection
+URLConnection.setReadTimeout
+NotificationManager.cancel
+NotificationManager.notify

@@ -1,0 +1,13 @@
+VIBRATE
+INTERNET
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+READ_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+ContentResolver.query
+PowerManager.newWakeLock
+TelephonyManager.getDeviceId
+URL.openConnection
+HttpURLConnection.disconnect
+HttpURLConnection.getResponseCode

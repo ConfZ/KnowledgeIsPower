@@ -1,0 +1,16 @@
+INTERNET
+RECEIVE_SMS
+SEND_SMS
+WRITE_EXTERNAL_STORAGE
+READ_PHONE_STATE
+WAKE_LOCK
+CALL_PHONE
+READ_SMS
+ACCESS_NETWORK_STATE
+WRITE_SETTINGS
+TelephonyManager.getSimOperator
+TelephonyManager.getSimState
+SmsManager.sendTextMessage
+SmsManager.getDefault
+NotificationManager.notify
+PowerManager.newWakeLock

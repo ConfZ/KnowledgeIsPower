@@ -1,0 +1,7 @@
+VIBRATE
+INTERNET
+ACCESS_NETWORK_STATE
+URL.openConnection
+HttpURLConnection.getResponseCode
+URLConnection.connect
+PackageManager.checkPermission

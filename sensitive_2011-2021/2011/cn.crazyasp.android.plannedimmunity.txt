@@ -1,0 +1,17 @@
+RESTART_PACKAGES
+ACCESS_COARSE_LOCATION
+INTERNET
+ACCESS_FINE_LOCATION
+READ_PHONE_STATE
+ActivityManager.restartPackage
+TelephonyManager.getSimSerialNumber
+TelephonyManager.getDeviceId
+URL.openConnection
+URLConnection.connect
+URLConnection.getContent
+URLConnection.setConnectTimeout
+URLConnection.setReadTimeout
+HttpURLConnection.getResponseCode
+URLConnection.getURL
+HttpURLConnection.disconnect
+LocationManager.requestLocationUpdates

@@ -1,0 +1,17 @@
+INTERNET
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+GET_TASKS
+URL.openConnection
+HttpURLConnection.disconnect
+HttpURLConnection.getResponseCode
+URLConnection.connect
+ContentResolver.query
+TelephonyManager.getNetworkType
+TelephonyManager.getPhoneType
+TelephonyManager.getNetworkOperator
+URLConnection.addRequestProperty
+HttpURLConnection.getResponseMessage
+PackageManager.checkPermission

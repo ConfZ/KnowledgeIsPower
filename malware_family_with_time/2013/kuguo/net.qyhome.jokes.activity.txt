@@ -1,0 +1,15 @@
+INTERNET
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+WAKE_LOCK
+ACCESS_NETWORK_STATE
+PowerManager.newWakeLock
+NotificationManager.notify
+TelephonyManager.getDeviceId
+NotificationManager.cancel
+TelephonyManager.getSubscriberId
+Runtime.exec
+WifiManager.getConnectionInfo
+HttpURLConnection.disconnect
+URL.openConnection

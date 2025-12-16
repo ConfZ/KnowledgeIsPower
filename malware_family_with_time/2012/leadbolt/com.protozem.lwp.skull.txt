@@ -1,0 +1,17 @@
+INTERNET
+READ_PHONE_STATE
+WAKE_LOCK
+ACCESS_NETWORK_STATE
+RECEIVE_BOOT_COMPLETED
+TelephonyManager.getNetworkOperatorName
+TelephonyManager.getNetworkOperator
+TelephonyManager.getDeviceId
+LocationManager.getLastKnownLocation
+TelephonyManager.getNetworkCountryIso
+TelephonyManager.getSimState
+WifiManager.getConnectionInfo
+URL.openConnection
+NotificationManager.notify
+NotificationManager.cancel
+PowerManager.newWakeLock
+LocationManager.requestLocationUpdates

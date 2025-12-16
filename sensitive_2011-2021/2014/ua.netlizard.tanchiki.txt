@@ -1,0 +1,7 @@
+VIBRATE
+SEND_SMS
+INTERNET
+URL.openConnection
+HttpURLConnection.disconnect
+SmsManager.getDefault
+SmsManager.sendTextMessage

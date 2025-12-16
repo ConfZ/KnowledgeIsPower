@@ -1,0 +1,15 @@
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+CAMERA
+INTERNET
+ACCESS_NETWORK_STATE
+FLASHLIGHT
+WRITE_EXTERNAL_STORAGE
+GET_TASKS
+Runtime.exec
+URLConnection.setConnectTimeout
+HttpURLConnection.getResponseCode
+HttpURLConnection.disconnect
+URL.openConnection
+URLConnection.setReadTimeout
+URLConnection.connect

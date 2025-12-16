@@ -1,0 +1,7 @@
+INTERNET
+ACCESS_WIFI_STATE
+SET_WALLPAPER
+READ_PHONE_STATE
+TelephonyManager.getDeviceId
+TelephonyManager.getNetworkType
+WifiManager.getConnectionInfo

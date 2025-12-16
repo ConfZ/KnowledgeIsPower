@@ -1,0 +1,16 @@
+INTERNET
+ACCESS_WIFI_STATE
+CHANGE_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+WAKE_LOCK
+ACCESS_NETWORK_STATE
+GET_TASKS
+ContentResolver.query
+ContentResolver.update
+ContentResolver.delete
+NotificationManager.cancel
+ContentResolver.registerContentObserver
+PowerManager.newWakeLock
+NotificationManager.notify
+TelephonyManager.isNetworkRoaming

@@ -1,0 +1,6 @@
+ACCESS_NETWORK_STATE
+VIBRATE
+INTERNET
+ActivityManager.getRunningAppProcesses
+Runtime.exec
+TelephonyManager.getDeviceId

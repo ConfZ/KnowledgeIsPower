@@ -1,0 +1,7 @@
+INTERNET
+READ_CONTACTS
+READ_PHONE_STATE
+CALL_PHONE
+ACCESS_NETWORK_STATE
+TelephonyManager.getDeviceId
+ContentResolver.query

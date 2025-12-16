@@ -1,0 +1,17 @@
+INTERNET
+READ_PHONE_STATE
+WAKE_LOCK
+ACCESS_NETWORK_STATE
+RECEIVE_BOOT_COMPLETED
+HttpURLConnection.disconnect
+URLConnection.setConnectTimeout
+HttpURLConnection.getResponseCode
+URLConnection.connect
+URL.openConnection
+LocationManager.requestLocationUpdates
+TelephonyManager.getNetworkCountryIso
+TelephonyManager.getNetworkOperator
+TelephonyManager.getNetworkOperatorName
+URL.openStream
+LocationManager.getLastKnownLocation
+ContentResolver.query

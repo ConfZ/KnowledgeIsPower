@@ -1,0 +1,16 @@
+SEND_SMS
+RECEIVE_SMS
+RESTART_PACKAGES
+ACCESS_COARSE_LOCATION
+INTERNET
+SmsManager.getDefault
+SmsManager.sendTextMessage
+LocationManager.requestLocationUpdates
+URL.openConnection
+HttpURLConnection.disconnect
+URLConnection.setConnectTimeout
+URLConnection.setReadTimeout
+URLConnection.addRequestProperty
+HttpURLConnection.getResponseCode
+URLConnection.getURL
+URLConnection.connect

@@ -1,0 +1,17 @@
+ACCESS_WIFI_STATE
+MOUNT_UNMOUNT_FILESYSTEMS
+READ_PHONE_STATE
+CHANGE_WIFI_MULTICAST_STATE
+INTERNET
+WRITE_EXTERNAL_STORAGE
+CHANGE_WIFI_STATE
+VIBRATE
+ACCESS_NETWORK_STATE
+READ_EXTERNAL_STORAGE
+Runtime.exec
+HttpURLConnection.disconnect
+URLConnection.setConnectTimeout
+HttpURLConnection.getResponseCode
+URLConnection.connect
+URL.openConnection
+URLConnection.setReadTimeout

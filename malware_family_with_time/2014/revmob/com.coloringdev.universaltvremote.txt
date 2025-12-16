@@ -1,0 +1,5 @@
+INTERNET
+ACCESS_NETWORK_STATE
+PowerManager.newWakeLock
+URL.openConnection
+ContentResolver.query

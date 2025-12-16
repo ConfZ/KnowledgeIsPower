@@ -1,0 +1,14 @@
+INTERNET
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+CHANGE_CONFIGURATION
+MOUNT_UNMOUNT_FILESYSTEMS
+ACCESS_NETWORK_STATE
+GET_TASKS
+Runtime.exec
+ActivityManager.getRunningAppProcesses
+ContentResolver.query
+URLConnection.setConnectTimeout
+URLConnection.setReadTimeout
+URL.openConnection
+URLConnection.getContent

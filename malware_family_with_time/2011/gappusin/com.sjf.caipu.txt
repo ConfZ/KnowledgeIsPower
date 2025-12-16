@@ -1,0 +1,17 @@
+SET_WALLPAPER
+RESTART_PACKAGES
+ACCESS_NETWORK_STATE
+WRITE_EXTERNAL_STORAGE
+GET_TASKS
+INTERNET
+READ_PHONE_STATE
+URL.openConnection
+URL.getContent
+URLConnection.connect
+ActivityManager.restartPackage
+TelephonyManager.getDeviceId
+LocationManager.getLastKnownLocation
+URLConnection.setConnectTimeout
+URLConnection.getContent
+NotificationManager.cancel
+NotificationManager.notify

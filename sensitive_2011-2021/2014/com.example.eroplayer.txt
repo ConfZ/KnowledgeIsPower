@@ -1,0 +1,15 @@
+INTERNET
+RECEIVE_SMS
+SEND_SMS
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+READ_SMS
+WRITE_SMS
+CLEAR_APP_CACHE
+TelephonyManager.getSimSerialNumber
+TelephonyManager.getDeviceId
+TelephonyManager.getSimOperator
+TelephonyManager.getSimOperatorName
+SmsManager.getDefault
+SmsManager.sendTextMessage
+ContentResolver.query

@@ -1,0 +1,13 @@
+DISABLE_KEYGUARD
+READ_PHONE_STATE
+WAKE_LOCK
+INTERNET
+ACCESS_NETWORK_STATE
+ContentResolver.query
+PowerManager.newWakeLock
+SmsManager.getDefault
+SmsManager.sendTextMessage
+HttpURLConnection.disconnect
+URL.openConnection
+URLConnection.connect
+HttpURLConnection.getResponseCode

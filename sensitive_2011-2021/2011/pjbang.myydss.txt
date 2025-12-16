@@ -1,0 +1,11 @@
+ACCESS_NETWORK_STATE
+WRITE_EXTERNAL_STORAGE
+INTERNET
+READ_PHONE_STATE
+ContentResolver.query
+TelephonyManager.getDeviceId
+URLConnection.connect
+HttpURLConnection.getResponseCode
+HttpURLConnection.disconnect
+URLConnection.getContent
+URL.openConnection

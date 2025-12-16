@@ -1,0 +1,17 @@
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+INTERNET
+WAKE_LOCK
+ACCESS_NETWORK_STATE
+WRITE_EXTERNAL_STORAGE
+GET_TASKS
+PowerManager.newWakeLock
+TelephonyManager.getDeviceId
+TelephonyManager.getSimSerialNumber
+TelephonyManager.getCallState
+URLConnection.setReadTimeout
+URL.openConnection
+HttpURLConnection.getResponseCode
+URLConnection.setConnectTimeout
+URLConnection.connect
+ContentResolver.query

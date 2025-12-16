@@ -1,0 +1,15 @@
+INTERNET
+RECEIVE_SMS
+SEND_SMS
+READ_PHONE_STATE
+CHANGE_CONFIGURATION
+RECEIVE_BOOT_COMPLETED
+NotificationManager.notify
+URLConnection.setConnectTimeout
+URL.openConnection
+URLConnection.connect
+HttpURLConnection.disconnect
+TelephonyManager.getNetworkOperator
+TelephonyManager.getDeviceId
+SmsManager.sendTextMessage
+SmsManager.getDefault

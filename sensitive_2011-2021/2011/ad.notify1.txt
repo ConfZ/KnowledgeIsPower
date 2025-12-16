@@ -1,0 +1,13 @@
+DELETE_PACKAGES
+SEND_SMS
+INSTALL_PACKAGES
+ACCESS_NETWORK_STATE
+WRITE_EXTERNAL_STORAGE
+INTERNET
+READ_PHONE_STATE
+URL.openConnection
+URLConnection.connect
+TelephonyManager.getNetworkOperator
+TelephonyManager.getDeviceId
+SmsManager.getDefault
+SmsManager.sendTextMessage

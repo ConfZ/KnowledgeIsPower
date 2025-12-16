@@ -1,0 +1,10 @@
+INTERNET
+ACCESS_NETWORK_STATE
+URL.openConnection
+URLConnection.connect
+LocationManager.getLastKnownLocation
+TelephonyManager.getSubscriberId
+TelephonyManager.getDeviceId
+TelephonyManager.getNetworkOperatorName
+TelephonyManager.getNetworkOperator
+TelephonyManager.getSimSerialNumber

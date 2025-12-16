@@ -1,0 +1,6 @@
+READ_PHONE_STATE
+SmsManager.sendTextMessage
+SmsManager.getDefault
+TelephonyManager.getSubscriberId
+TelephonyManager.getDeviceId
+PowerManager.newWakeLock

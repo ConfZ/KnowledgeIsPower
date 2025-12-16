@@ -1,0 +1,15 @@
+READ_SMS
+ACCESS_NETWORK_STATE
+ACCESS_COARSE_LOCATION
+INTERNET
+READ_PHONE_STATE
+URL.openConnection
+URLConnection.connect
+HttpURLConnection.getResponseCode
+PackageManager.checkPermission
+TelephonyManager.getSubscriberId
+TelephonyManager.getDeviceId
+TelephonyManager.getNetworkOperatorName
+TelephonyManager.getNetworkOperator
+TelephonyManager.getSimSerialNumber
+LocationManager.getLastKnownLocation

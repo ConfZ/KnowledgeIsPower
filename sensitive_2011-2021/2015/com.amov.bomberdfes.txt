@@ -1,0 +1,16 @@
+INTERNET
+ACCESS_WIFI_STATE
+BLUETOOTH
+CHANGE_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+WAKE_LOCK
+ACCESS_NETWORK_STATE
+PowerManager.newWakeLock
+WifiManager.setWifiEnabled
+BluetoothAdapter.getBondedDevices
+TelephonyManager.getDeviceId
+URL.openStream
+WifiManager.getConnectionInfo
+BluetoothSocket.connect
+BluetoothAdapter.getRemoteDevice

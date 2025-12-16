@@ -1,0 +1,17 @@
+ACCESS_NETWORK_STATE
+ACCESS_WIFI_STATE
+INTERNET
+READ_PHONE_STATE
+HttpURLConnection.disconnect
+URLConnection.connect
+HttpURLConnection.getResponseCode
+URL.openConnection
+URL.openStream
+PackageManager.checkPermission
+ContentResolver.query
+ContentResolver.delete
+NotificationManager.cancel
+NotificationManager.notify
+WifiManager.getConnectionInfo
+TelephonyManager.getDeviceId
+PowerManager.newWakeLock

@@ -1,0 +1,15 @@
+INTERNET
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+MOUNT_UNMOUNT_FILESYSTEMS
+ACCESS_NETWORK_STATE
+URL.openConnection
+HttpURLConnection.disconnect
+NotificationManager.cancel
+NotificationManager.notify
+ContentResolver.query
+URLConnection.setConnectTimeout
+URLConnection.setReadTimeout
+HttpURLConnection.getResponseCode
+SmsManager.getDefault
+SmsManager.sendTextMessage

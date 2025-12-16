@@ -1,0 +1,8 @@
+ACCESS_NETWORK_STATE
+ACCESS_FINE_LOCATION
+ACCESS_COARSE_LOCATION
+INTERNET
+LocationManager.getLastKnownLocation
+HttpURLConnection.getResponseCode
+URL.openConnection
+NotificationManager.notify

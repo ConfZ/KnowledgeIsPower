@@ -1,0 +1,16 @@
+INTERNET
+VIBRATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+GET_TASKS
+PowerManager.newWakeLock
+URL.openConnection
+HttpURLConnection.getResponseCode
+URLConnection.connect
+HttpURLConnection.disconnect
+ContentResolver.query
+TelephonyManager.getNetworkOperator
+TelephonyManager.getNetworkType
+URLConnection.addRequestProperty
+PackageManager.checkPermission

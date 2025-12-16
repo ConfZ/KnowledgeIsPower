@@ -1,0 +1,8 @@
+CHANGE_WIFI_STATE
+INTERNET
+ACCESS_WIFI_STATE
+WifiManager.getScanResults
+WifiManager.isWifiEnabled
+WifiManager.calculateSignalLevel
+WifiManager.getConnectionInfo
+NotificationManager.notify

@@ -1,0 +1,16 @@
+SET_WALLPAPER
+ACCESS_NETWORK_STATE
+RECEIVE_BOOT_COMPLETED
+WRITE_EXTERNAL_STORAGE
+GET_TASKS
+INTERNET
+READ_PHONE_STATE
+NotificationManager.cancel
+NotificationManager.notify
+URL.openConnection
+TelephonyManager.getSubscriberId
+TelephonyManager.getDeviceId
+WifiManager.getConnectionInfo
+URLConnection.setConnectTimeout
+URLConnection.getContent
+ContentResolver.query

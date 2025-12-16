@@ -1,0 +1,2 @@
+WAKE_LOCK
+Runtime.exec

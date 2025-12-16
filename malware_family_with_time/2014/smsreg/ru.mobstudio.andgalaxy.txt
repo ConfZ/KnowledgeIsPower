@@ -1,0 +1,6 @@
+INTERNET
+VIBRATE
+WRITE_EXTERNAL_STORAGE
+READ_EXTERNAL_STORAGE
+NotificationManager.notify
+NotificationManager.cancel

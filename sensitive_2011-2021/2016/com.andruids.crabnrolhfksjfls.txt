@@ -1,0 +1,17 @@
+INTERNET
+ACCESS_WIFI_STATE
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+ACCESS_NETWORK_STATE
+URL.openStream
+HttpURLConnection.getResponseCode
+HttpURLConnection.getRequestMethod
+HttpURLConnection.getResponseMessage
+HttpURLConnection.usingProxy
+HttpURLConnection.disconnect
+URLConnection.getContent
+URLConnection.getPermission
+HttpURLConnection.getPermission
+URLConnection.getURL
+URLConnection.connect
+URLConnection.getDefaultUseCaches

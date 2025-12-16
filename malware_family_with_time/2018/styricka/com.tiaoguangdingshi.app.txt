@@ -1,0 +1,17 @@
+ACCESS_WIFI_STATE
+BLUETOOTH
+MOUNT_UNMOUNT_FILESYSTEMS
+WAKE_LOCK
+INTERNET
+CHANGE_CONFIGURATION
+ACCESS_NETWORK_STATE
+WRITE_EXTERNAL_STORAGE
+GET_TASKS
+Runtime.exec
+BluetoothAdapter.getRemoteDevice
+PowerManager.newWakeLock
+ContentResolver.query
+URL.openConnection
+URLConnection.setConnectTimeout
+URLConnection.setReadTimeout
+URLConnection.getContent

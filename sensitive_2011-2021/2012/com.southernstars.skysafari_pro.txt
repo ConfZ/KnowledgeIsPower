@@ -1,0 +1,16 @@
+INTERNET
+VIBRATE
+ACCESS_FINE_LOCATION
+BLUETOOTH
+WRITE_EXTERNAL_STORAGE
+WAKE_LOCK
+ACCESS_NETWORK_STATE
+TelephonyManager.getDeviceId
+Runtime.exec
+URL.openConnection
+PowerManager.newWakeLock
+URLConnection.getContent
+BluetoothAdapter.getBondedDevices
+BluetoothSocket.connect
+LocationManager.getLastKnownLocation
+LocationManager.requestLocationUpdates

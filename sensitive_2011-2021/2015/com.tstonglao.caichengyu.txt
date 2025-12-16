@@ -1,0 +1,17 @@
+INTERNET
+READ_PHONE_STATE
+WRITE_EXTERNAL_STORAGE
+MOUNT_UNMOUNT_FILESYSTEMS
+ACCESS_NETWORK_STATE
+GET_TASKS
+ContentResolver.query
+PowerManager.newWakeLock
+NotificationManager.cancel
+NotificationManager.notify
+TelephonyManager.getSubscriberId
+TelephonyManager.getDeviceId
+HttpURLConnection.disconnect
+URL.openConnection
+URLConnection.setConnectTimeout
+HttpURLConnection.getResponseCode
+URLConnection.connect

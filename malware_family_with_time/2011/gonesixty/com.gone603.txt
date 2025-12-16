@@ -1,0 +1,4 @@
+READ_CONTACTS
+READ_SMS
+INTERNET
+ContentResolver.query
